@@ -15,8 +15,8 @@
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Vũ Hương Lan | 2451160803 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160803@e.tlu.edu.vn |
 | 2 | Phạm Trường An | 2451160741 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160741@e.tlu.edu.vn |
-| 3 | Nguyễn Văn Đa | 2451160819 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 4 | Nguyễn Hữu Quyết | 2451160819 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 3 | Nguyễn Văn Đa | 2451160819 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160819@e.tlu.edu.vn |
+| 4 | Nguyễn Hữu Quyết | 2451160819 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160819@e.tlu.edu.vn |
 | 5 | Trịnh Thị Thanh Thư | 2451160832 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160832@e.tlu.edu.vn |
 | 6 | Cao Thanh Tùng | 2451160846 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | tung23062006@gmail.com |
 
