@@ -16,7 +16,7 @@
 | 1 | Vũ Hương Lan | 2451160803 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160803@e.tlu.edu.vn |
 | 2 | [] | [20210002] | [66HTTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
 | 3 | [Nguyễn Văn Đa] | [2451160753] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 4 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 4 | [Nguyễn Hữu Quyết] | [2451160819] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 | 5 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 | 6 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 
