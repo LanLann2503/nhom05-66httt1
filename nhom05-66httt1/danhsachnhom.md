@@ -18,7 +18,7 @@
 | 3 | Nguyễn Văn Đa | [2451160819] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 | 4 | Nguyễn Hữu Quyết | [2451160819] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 | 5 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 6 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 6 | [Cao Thanh Tùng] | [2451160846] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | tung23062006@gmail.com |
 
 ---
 
