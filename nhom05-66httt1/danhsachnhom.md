@@ -4,7 +4,7 @@
 
 - **Tên nhóm:** `nhom05-66httt1`
 - **Tên lớp học phần:** CSE392-66HTTT1
-- **Tên đề tài / dự án:** Quản lý dự án công nghệ thông tin
+- **Tên đề tài / dự án:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 
 ---
@@ -14,11 +14,11 @@
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Vũ Hương Lan | 2451160803 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160803@e.tlu.edu.vn |
-| 2 | [] | [20210002] | [66HTTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
-| 3 | Nguyễn Hữu Quyết | 2451160819 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 4 | [Lê Văn C] | [20210003] | [66HTTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 5 | Trịnh Thị Thanh Thư | 2451160832 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
-| 6 | Cao Thanh Tùng | 2451160846 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 2 | Phạm Trường An | 2451160741 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160741@e.tlu.edu.vn |
+| 3 | Nguyễn Hữu Quyết | 2451160819 | 66HTTT1 | Thành viên (Backend Dev) | Thiết kế cơ sở dữ liệu, phát triển backend và xây dựng demo | 100% | 2451160819@e.tlu.edu.vn |
+| 4 | Cao Thanh Tùng | 2451160846 | 66HTTT1 | Thành viên (Frontend Dev) | Thiết kế giao diện (UI/UX), phát triển frontend và tích hợp demo | 100% | tung23062006@gmail.com |
+| 5 | Trịnh Thị Thanh Thư | 2451160832 | 66HTTT1 | Thành viên (QA/Tester) | Lập kế hoạch kiểm thử, kiểm thử chất lượng sản phẩm và theo dõi tiến độ | 100% | 2451160832@e.tlu.edu.vn |
+| 6 | Nguyễn Văn Đa | 2451160753 | 66HTTT1 | Thành viên (Chi phí & Rủi ro) | Ước lượng chi phí, quản lý nhân lực, lập sổ đăng ký rủi ro và tổng hợp báo cáo | 100% | 2451160753@e.tlu.edu.vn |
 
 ---
 
