@@ -16,6 +16,8 @@
 | 1 | [Nguyễn Văn A] | [20210001] | [65CNTT1] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | a@student.edu.vn |
 | 2 | [Trần Thị B] | [20210002] | [65CNTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
 | 3 | [Lê Văn C] | [20210003] | [65CNTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 6 | [Cao Thanh Tùng] | [2451160846] | [66HTTT1] |
+Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 
 ---
 
