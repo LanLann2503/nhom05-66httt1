@@ -21,14 +21,14 @@
 **Danh sách thành viên ánh xạ từ `danhsachnhom.md`:**
 1. **Vũ Hương Lan** — Nhóm trưởng (`PM`)
 2. **Phạm Trường An** — Phân tích nghiệp vụ (`BA`)
-3. **Nguyễn Văn Đa** — Phát triển Backend & CSDL (`BE`)
-4. **Nguyễn Hữu Quyết** — Phát triển Frontend & UI/UX (`FE`)
+3. **Nguyễn Hữu Quyết** — Phát triển Backend & CSDL (`BE`)
+4. **Cao Thanh Tùng** — Phát triển Frontend & UI/UX (`FE`)
 5. **Trịnh Thị Thanh Thư** — Kiểm thử & Đảm bảo chất lượng (`QA`)
-6. **Cao Thanh Tùng** — Quản lý Chi phí, Rủi ro & Báo cáo (`CR`)
+6. **Nguyễn Văn Đa** — Quản lý Chi phí, Rủi ro & Báo cáo (`CR`)
 
 ### 2.2. Bảng ma trận RACI ánh xạ theo gói công việc WBS
 
-| Mã WBS | Tên gói công việc | Vũ Hương Lan (PM) | Phạm Trường An (BA) | Nguyễn Văn Đa (BE) | Nguyễn Hữu Quyết (FE) | Trịnh Thị Thanh Thư (QA) | Cao Thanh Tùng (CR) |
+| Mã WBS | Tên gói công việc | Vũ Hương Lan (PM) | Phạm Trường An (BA) | Nguyễn Văn Đa (CR) | Nguyễn Hữu Quyết (BE) | Trịnh Thị Thanh Thư (QA) | Cao Thanh Tùng (FE) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1.1.1** | Lập Project Charter và Tuyên bố phạm vi | **A** | **R** | C | C | I | C |
 | **1.1.2** | Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực | **A** | C | C | C | I | **R** |
