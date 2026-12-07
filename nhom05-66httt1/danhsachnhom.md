@@ -4,7 +4,7 @@
 
 - **Tên nhóm:** `nhom05-66httt1`
 - **Tên lớp học phần:** CSE392-66HTTT1
-- **Tên đề tài / dự án:** Quản lý dự án công nghệ thông tin
+- **Tên đề tài / dự án:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 
 ---
