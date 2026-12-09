@@ -28,7 +28,7 @@
 
 ### 2.2. Bảng ma trận RACI ánh xạ theo gói công việc WBS
 
-| Mã WBS | Tên gói công việc | Vũ Hương Lan (PM) | Phạm Trường An (BA) | Nguyễn Văn Đa (CR) | Nguyễn Hữu Quyết (BE) | Trịnh Thị Thanh Thư (QA) | Cao Thanh Tùng (FE) |
+| Mã WBS | Tên gói công việc | Vũ Hương Lan (PM) | Phạm Trường An (BA) | Nguyễn Hữu Quyết (BE) | Cao Thanh Tùng (FE) | Trịnh Thị Thanh Thư (QA) | Nguyễn Văn Đa (CR) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1.1.1** | Lập Project Charter và Tuyên bố phạm vi | **A** | **R** | C | C | I | C |
 | **1.1.2** | Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực | **A** | C | C | C | I | **R** |
