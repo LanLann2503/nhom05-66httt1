@@ -16,29 +16,29 @@
 ### Nhóm A — Kiểm tra phạm vi và độ bao phủ ước lượng
 
 - [ ] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
-  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu danh sách WBS Cấp 3 tại `01-pham-vi-du-an/` và GitHub Issues tại `02-github-projects/` với bảng PERT trong `02_bang_uoc_luong_pert_wbs.md`.
-- [ ] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
-  - **Minh chứng / Vị trí đối chiếu:** Các dòng công việc ẩn được liệt kê và ước lượng giờ công trong `02_bang_uoc_luong_pert_wbs.md`.
-- [ ] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
-  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu danh sách Out-of-Scope tại `01-pham-vi-du-an/` với toàn bộ các mục trong `02_bang_uoc_luong_pert_wbs.md` (0 hạng mục vi phạm).
-- [ ] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng phân loại 4 nhóm RBS trong `01_co_cau_va_nang_luc_nguon_luc.md` và phần ước lượng phi nhân sự, dự toán trong `02_bang_uoc_luong_pert_wbs.md`.
+  - **Minh chứng / Vị trí đối chiếu:** Đã ước lượng đủ **18/18 gói WBS Cấp 3** (`1.1.1`–`1.6.3`) trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3 & 4). *(Lưu ý: cần điền bổ sung mã `Issue #` thực tế từ GitHub Projects thay cho `#...`).*
+- [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
+  - **Minh chứng / Vị trí đối chiếu:** Đã đưa vào bảng PERT trong `02_bang_uoc_luong_pert_wbs.md`: `1.1.3` (họp nhóm & rủi ro: `14.00h`), `1.5.3` (UAT & sửa lỗi: `12.67h`), `1.6.2` (viết báo cáo NCKH: `16.33h`), `1.6.3` (slide thuyết trình: `8.33h`).
+- [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
+  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu `01-pham-vi-du-an/02_tuyen_bo_pham_vi.md` với 18 gói trong `02_bang_uoc_luong_pert_wbs.md` (0 hạng mục vi phạm).
+- [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
+  - **Minh chứng / Vị trí đối chiếu:** 4 nhóm RBS trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 2) và phần ước lượng phi nhân sự, dự toán trong `02_bang_uoc_luong_pert_wbs.md` (Mục 5 & 6), thống nhất đơn vị `person-hours` và `VNĐ`.
 
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 
-- [ ] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
-  - **Minh chứng / Vị trí đối chiếu:** Các cột `O`, `M`, `P`, `E`, `sigma` của 100% gói công việc trong `02_bang_uoc_luong_pert_wbs.md`.
-- [ ] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
-  - **Minh chứng / Vị trí đối chiếu:** Cột ghi chú / cảnh báo rủi ro đối với các gói có `sigma` cao trong `02_bang_uoc_luong_pert_wbs.md`.
-- [ ] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
-  - **Minh chứng / Vị trí đối chiếu:** Cột `Cơ sở ước lượng (Basis of Estimates)` trong `02_bang_uoc_luong_pert_wbs.md`.
-- [ ] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng tính `Available Hours` trong `01_co_cau_va_nang_luc_nguon_luc.md` và dòng `Quỹ dự phòng rủi ro (10%–20%)` tách riêng ở cuối bảng tổng hợp `02_bang_uoc_luong_pert_wbs.md`.
+- [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
+  - **Minh chứng / Vị trí đối chiếu:** 18/18 gói trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3) thỏa mãn $O \le M \le P$, tổng nỗ lực cơ sở `247.67` giờ.
+- [x] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
+  - **Minh chứng / Vị trí đối chiếu:** Cột `Cảnh báo rủi ro` trong `02_bang_uoc_luong_pert_wbs.md` đã gắn cảnh báo **`Cao`** ($\sigma > 2.2$) cho 4 gói: `1.3.3` ($\sigma=2.33$), `1.4.1` ($\sigma=2.33$), `1.4.2` ($\sigma=3.00$), `1.4.3` ($\sigma=3.00$).
+- [x] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
+  - **Minh chứng / Vị trí đối chiếu:** Cột `Cơ sở ước lượng (Basis of Estimates)` trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3) giải trình cụ thể số trang, số API, số màn hình, số lượng Test Case.
+- [x] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
+  - **Minh chứng / Vị trí đối chiếu:** Áp dụng `Focus Factor = 0.75` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1); tách riêng dòng `Quỹ dự phòng rủi ro (15%)` = `37.15` giờ và `75.000 VNĐ` (chi phí trực tiếp) trong `02_bang_uoc_luong_pert_wbs.md` (Mục 4.1 & 6.3).
 
 ### Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
-- [ ] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng quỹ giờ khả dụng theo tuần của từng thành viên trong `01_co_cau_va_nang_luc_nguon_luc.md`.
+- [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
+  - **Minh chứng / Vị trí đối chiếu:** Bảng quỹ giờ khả dụng của 6 thành viên (tổng `522.0` giờ / 12 tuần) trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.2 & 4.3).
 - [ ] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
   - **Minh chứng / Vị trí đối chiếu:** Bảng so sánh `Utilization %` Trước và Sau điều chỉnh trong `03_danh_gia_va_can_bang_nguon_luc.md`.
 - [ ] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
@@ -61,10 +61,10 @@
 
 | Nhóm tiêu chí | Số tiêu chí đạt | Tổng số | Ghi chú |
 | :--- | :---: | :---: | :--- |
-| Nhóm A — Phạm vi và độ bao phủ | `0 / 4` | 4 | Chờ đối chiếu với `01`, `02` |
-| Nhóm B — Phương pháp và độ tin cậy | `0 / 4` | 4 | Chờ đối chiếu với `01`, `02` |
-| Nhóm C — Năng lực và cân bằng tải | `0 / 4` | 4 | Chờ đối chiếu với `01`, `03` |
+| Nhóm A — Phạm vi và độ bao phủ | `3 / 4` | 4 | Còn `C01` (chờ điền mã `Issue #` vào file `02`) |
+| Nhóm B — Phương pháp và độ tin cậy | `4 / 4` | 4 | Đã kiểm tra đủ trên `01`, `02` |
+| Nhóm C — Năng lực và cân bằng tải | `1 / 4` | 4 | Đạt `C09`; `C10–C12` chờ file `03` |
 | Nhóm D — Đồng bộ GitHub & kỷ luật Git | `0 / 3` | 3 | Kiểm tra trước khi nộp bài |
-| **TỔNG CỘNG** | **`0 / 15`** | **15** | |
+| **TỔNG CỘNG** | **`8 / 15`** | **15** | |
 
 - **Kết luận:** *(Cập nhật thành "Đạt yêu cầu, sẵn sàng nộp" sau khi 15/15 tiêu chí được kiểm tra và đánh dấu `[x]`)*
