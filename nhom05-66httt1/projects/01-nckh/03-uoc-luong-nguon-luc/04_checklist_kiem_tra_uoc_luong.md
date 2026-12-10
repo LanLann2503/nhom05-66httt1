@@ -39,12 +39,12 @@
 
 - [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
   - **Minh chứng / Vị trí đối chiếu:** Bảng quỹ giờ khả dụng của 6 thành viên (tổng `522.0` giờ / 12 tuần) trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.2 & 4.3).
-- [ ] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
-  - **Minh chứng / Vị trí đối chiếu:** Bảng so sánh `Utilization %` Trước và Sau điều chỉnh trong `03_danh_gia_va_can_bang_nguon_luc.md`.
-- [ ] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng `Skill Matrix` trong `01_co_cau_va_nang_luc_nguon_luc.md` và mục phân tích `Skill Gap` & `Single Point of Failure` trong `03_danh_gia_va_can_bang_nguon_luc.md`.
-- [ ] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
-  - **Minh chứng / Vị trí đối chiếu:** Mục đánh giá tính khả thi hạ tầng, dữ liệu và ngân sách trong `03_danh_gia_va_can_bang_nguon_luc.md`.
+- [x] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
+  - **Minh chứng / Vị trí đối chiếu:** Bảng so sánh Trước & Sau điều chỉnh trong `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 5.3): `0` thành viên `> 100%`, triệt tiêu 8 điểm quá tải cục bộ (đỉnh tuần tối đa `90.0%`), chênh lệch Max–Min giảm từ `68.21%` xuống **`11.30%`** (đạt `<= 20%`).
+- [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
+  - **Minh chứng / Vị trí đối chiếu:** `Skill Matrix` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3) và phân tích `Skill Gap` (Mục 3.1) + `SPOF` (Mục 3.2) trong `03_danh_gia_va_can_bang_nguon_luc.md` (chỉ rõ SPOF ở *LLM API & Prompt Engineering* và giải pháp *Pair Work*, *Backup*).
+- [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
+  - **Minh chứng / Vị trí đối chiếu:** Mục 4 trong `03_danh_gia_va_can_bang_nguon_luc.md`: xác nhận laptop `8–16 GB` RAM đáp ứng tốt, dữ liệu khảo sát/giả lập hợp pháp, ngân sách khả thi kèm phương án *Free Tier* & *Rule-based fallback*.
 
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
@@ -63,8 +63,8 @@
 | :--- | :---: | :---: | :--- |
 | Nhóm A — Phạm vi và độ bao phủ | `3 / 4` | 4 | Còn `C01` (chờ điền mã `Issue #` vào file `02`) |
 | Nhóm B — Phương pháp và độ tin cậy | `4 / 4` | 4 | Đã kiểm tra đủ trên `01`, `02` |
-| Nhóm C — Năng lực và cân bằng tải | `1 / 4` | 4 | Đạt `C09`; `C10–C12` chờ file `03` |
+| Nhóm C — Năng lực và cân bằng tải | `4 / 4` | 4 | Đã kiểm tra đủ `C09–C12` trên `01`, `03` |
 | Nhóm D — Đồng bộ GitHub & kỷ luật Git | `0 / 3` | 3 | Kiểm tra trước khi nộp bài |
-| **TỔNG CỘNG** | **`8 / 15`** | **15** | |
+| **TỔNG CỘNG** | **`11 / 15`** | **15** | |
 
 - **Kết luận:** *(Cập nhật thành "Đạt yêu cầu, sẵn sàng nộp" sau khi 15/15 tiêu chí được kiểm tra và đánh dấu `[x]`)*
