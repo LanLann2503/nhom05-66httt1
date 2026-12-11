@@ -12,7 +12,7 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
 
 | STT | Thành phần hạ tầng | Thông số / Cấu hình dự kiến | Mục đích sử dụng | Đơn vị đo | Khối lượng | Chi phí dự kiến |
 | :-: | :--- | :--- | :--- | :---: | :---: | ---: |
-| 1 | **Máy tính cá nhân (5 thành viên)** | CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD 256 GB+ | Lập trình Frontend/Backend, chạy local server, kiểm thử, soạn báo cáo | Máy | 5 máy | 0 VNĐ *(tài sản sẵn có)* |
+| 1 | **Máy tính cá nhân (6 thành viên)** | CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD 256 GB+ | Lập trình Frontend/Backend, chạy local server, kiểm thử, soạn báo cáo | Máy | 6 máy | 0 VNĐ *(tài sản sẵn có)* |
 | 2 | **Frontend Hosting (Vercel / Netlify)** | Gói Hobby/Free (100 GB bandwidth/tháng, HTTPS tự động) | Triển khai giao diện web ứng dụng | Tháng | 3 tháng | 0 VNĐ |
 | 3 | **Backend & AI Service Hosting (Render / Railway)** | 512 MB – 1 GB RAM, 0.5–1 vCPU (Free tier / Student pack) | Chạy API server, xử lý logic lập lịch & gọi LLM API | Tháng | 3 tháng | 0 – 150.000 VNĐ |
 | 4 | **Database Hosting (Supabase / MongoDB Atlas / Neon)** | PostgreSQL/NoSQL Free Tier (500 MB – 1 GB storage) | Lưu trữ hồ sơ sinh viên, môn học, lịch học, tiến độ | Tháng | 3 tháng | 0 VNĐ |
@@ -24,10 +24,10 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
 ### 2.1. Phần mềm & Công cụ phát triển
 | STT | Công cụ / Phần mềm | Loại giấy phép | Mục đích sử dụng | Số lượng | Chi phí |
 | :-: | :--- | :--- | :--- | :---: | ---: |
-| 1 | VS Code / Cursor / GitHub Copilot (Student) | Miễn phí / GitHub Education | Soạn thảo mã nguồn, debug | 5 tài khoản | 0 VNĐ |
-| 2 | Git & GitHub / GitHub Projects | Miễn phí | Quản lý mã nguồn, phân công Issues & tiến độ | 5 tài khoản | 0 VNĐ |
-| 3 | Figma (Free / Education) | Miễn phí | Thiết kế UI/UX, wireframe giao diện web | 5 tài khoản | 0 VNĐ |
-| 4 | Postman / Swagger | Miễn phí | Kiểm thử API Backend & luồng gọi LLM | 5 tài khoản | 0 VNĐ |
+| 1 | VS Code / Cursor / GitHub Copilot (Student) | Miễn phí / GitHub Education | Soạn thảo mã nguồn, debug | 6 tài khoản | 0 VNĐ |
+| 2 | Git & GitHub / GitHub Projects | Miễn phí | Quản lý mã nguồn, phân công Issues & tiến độ | 6 tài khoản | 0 VNĐ |
+| 3 | Figma (Free / Education) | Miễn phí | Thiết kế UI/UX, wireframe giao diện web | 6 tài khoản | 0 VNĐ |
+| 4 | Postman / Swagger | Miễn phí | Kiểm thử API Backend & luồng gọi LLM | 6 tài khoản | 0 VNĐ |
 | 5 | Thư viện mã nguồn mở (React/Next.js, FastAPI/Express, TailwindCSS...) | MIT / Apache 2.0 | Xây dựng giao diện và backend hệ thống | Trọn bộ | 0 VNĐ |
 
 ### 2.2. APIs bên thứ ba & Dữ liệu NCKH
@@ -50,30 +50,30 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
 | In ấn tài liệu, báo cáo NCKH, biểu mẫu khảo sát | In bản thảo góp ý & bản nộp hội đồng | 200.000 |
 | **Tổng chi phí trực tiếp (Base Cost)** | | **700.000 VNĐ** |
 
-### 3.2. Chi phí nhân công quy đổi giả định (Thực hành lập dự toán CNTT)
+### 3.2. Chi phí nhân công quy đổi giả định (Thực hành lập dự toán CNTT — đồng bộ với `02_` và `03_`)
 > *Lưu ý: Đây là chi phí quy đổi giả định theo mức lương thực tập sinh/junior để thực hành lập dự toán dự án CNTT, không phải chi phí tiền mặt thực chi.*
 
-| Vai trò | Đơn giá giả định (VNĐ/giờ) | Ghi chú |
-| :--- | :---: | :--- |
-| Project Manager (PM) / BA | 60.000 | Quản lý tiến độ, phạm vi, tài liệu phân tích |
-| AI / Prompt Engineer | 70.000 | Thiết kế prompt, luồng sinh lịch & tái lập lịch |
-| Backend Developer | 65.000 | Xây dựng API, CSDL, tích hợp LLM |
-| Frontend Developer | 60.000 | Thiết kế UI/UX, giao diện web responsive |
-| QA / Tester & Báo cáo | 50.000 | Kiểm thử, tổng hợp khảo sát, viết báo cáo NCKH |
+| Vai trò | Giờ công `E` sau cân bằng (`03_`) | Đơn giá giả định (VNĐ/giờ) | Thành tiền cơ sở (VNĐ) | Ghi chú |
+| :--- | :---: | :---: | :---: | :--- |
+| Project Manager (`PM` — Vũ Hương Lan) | `37.99` | `80.000` | `3.039.200` | Điều phối tiến độ, review, kiểm soát phạm vi & hỗ trợ tài liệu |
+| Phân tích nghiệp vụ (`BA` — Phạm Trường An) | `48.16` | `70.000` | `3.371.200` | Khảo sát, phân tích yêu cầu, viết SRS & hỗ trợ thiết kế |
+| Lập trình Backend & AI (`BE/AI` — Nguyễn Hữu Quyết) | `51.66` | `90.000` | `4.649.400` | Thiết kế CSDL, Backend API, prompt & mô-đun AI lập lịch |
+| Lập trình Frontend & UI/UX (`FE` — Cao Thanh Tùng) | `44.00` | `80.000` | `3.520.000` | Thiết kế UI/UX Figma, giao diện web responsive & tích hợp API |
+| Kiểm thử chất lượng (`QA` — Trịnh Thị Thanh Thư) | `30.84` | `65.000` | `2.004.600` | Test Plan, Test Case, kiểm thử API/AI & điều phối UAT |
+| Chi phí, Rủi ro & Báo cáo (`CR` — Nguyễn Văn Đa) | `34.99` | `65.000` | `2.274.350` | Dự toán chi phí, Risk Register & tổng hợp báo cáo NCKH |
+| **Tổng chi phí nhân công quy đổi cơ sở** | **`247.64`** | — | **`18.858.750`** | Cộng dự phòng `15%` (`2.828.813 VNĐ`) = **`21.687.563 VNĐ`** |
 
-*(Tổng chi phí nhân công quy đổi = Tổng giờ công kỳ vọng $E$ từ file `02_bang_uoc_luong_pert_wbs.md` × đơn giá tương ứng theo từng vai trò).*
-
-### 3.3. Khoản dự phòng rủi ro (Contingency Reserve: 15%)
-- **Tỷ lệ áp dụng:** **15%** trên tổng chi phí trực tiếp (nằm trong khung chuẩn `10%–20%`).
-- **Giá trị dự phòng trực tiếp:** `700.000 × 15% = 105.000 VNĐ`.
-- **Tổng ngân sách trực tiếp dự kiến (đã gồm dự phòng):** **`805.000 VNĐ`** (~161.000 VNĐ/thành viên cho cả kỳ NCKH).
+### 3.3. Khoản dự phòng rủi ro (Contingency Reserve: 15%) và Tổng dự toán
+- **Tỷ lệ áp dụng:** **15%** tách riêng trên cả chi phí trực tiếp và nhân công quy đổi (nằm trong khung chuẩn `10%–20%`).
+- **Chi phí trực tiếp:** `700.000 VNĐ` cơ sở + `105.000 VNĐ` dự phòng (`15%`) = **`805.000 VNĐ`** (~`134.167 VNĐ`/thành viên cho **6 thành viên**).
+- **Tổng dự toán toàn dự án (Trực tiếp + Nhân công quy đổi + Dự phòng 15%):** `19.558.750 VNĐ` cơ sở + `2.933.813 VNĐ` dự phòng = **`22.492.563 VNĐ`**.
 
 ---
 
 ## 4. Đánh Giá Tính Khả Thi Hạ Tầng, Dữ Liệu & Ngân Sách
 
 1. **Tính khả thi về Hạ tầng & Phần cứng:**
-   - **Đánh giá:** **Khả thi cao.** Hệ thống không tự huấn luyện mô hình Deep Learning nặng mà gọi LLM qua API, nên máy tính cá nhân hiện có của 5 thành viên (RAM 8–16 GB) hoàn toàn đáp ứng tốt việc lập trình và chạy thử nghiệm.
+   - **Đánh giá:** **Khả thi cao.** Hệ thống không tự huấn luyện mô hình Deep Learning nặng mà gọi LLM qua API, nên máy tính cá nhân hiện có của 6 thành viên (RAM 8–16 GB) hoàn toàn đáp ứng tốt việc lập trình và chạy thử nghiệm.
    - **Phương án dự phòng miễn phí:** Nếu gói miễn phí của Render/Railway bị giới hạn giờ chạy hoặc ngủ đông (cold start), nhóm chuyển sang dùng **GitHub Student Developer Pack** (tín dụng Azure/DigitalOcean miễn phí) hoặc chạy demo trực tiếp trên môi trường local kết hợp tunnel (ngrok/Cloudflare Tunnel).
 
 2. **Tính khả thi về Dữ liệu & Pháp lý:**
@@ -81,5 +81,5 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
    - **Phương án đảm bảo:** Dữ liệu khảo sát qua Google Forms được ẩn danh trước khi đưa vào báo cáo NCKH.
 
 3. **Tính khả thi về Ngân sách & Chi phí API:**
-   - **Đánh giá:** **Khả thi với mức chi trả sinh viên** (~161.000 VNĐ/người cho toàn bộ dự án).
+   - **Đánh giá:** **Khả thi với mức chi trả sinh viên** (~`134.167 VNĐ`/người cho toàn bộ dự án khi chia 6 thành viên).
    - **Phương án tối ưu chi phí (0 VNĐ cho LLM):** Ưu tiên sử dụng **Google Gemini API (Free Tier)** trong suốt giai đoạn phát triển và kiểm thử nội bộ; chỉ dùng khoản ngân sách dự phòng cho OpenAI/Gemini trả phí nếu lưu lượng thử nghiệm thực tế vượt quá giới hạn request/phút (RPM) của gói miễn phí.

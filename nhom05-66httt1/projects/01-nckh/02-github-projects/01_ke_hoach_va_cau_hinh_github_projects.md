@@ -21,9 +21,9 @@
 | 1 | Vũ Hương Lan | 2451160803 | Nhóm trưởng (`PM`) | `LanLann2503` | Phê duyệt (`A`) toàn bộ 18 Issues, quản trị Project Board, Milestone & kiểm duyệt PR |
 | 2 | Phạm Trường An | 2451160741 | Phân tích nghiệp vụ (`BA`) | `Anpham66HTTT1` | Phụ trách (`R`) gói `1.1.1`, toàn bộ giai đoạn `M1.2` (`1.2.1–1.2.3`) và đồng chủ trì `1.6.3` |
 | 3 | Nguyễn Hữu Quyết | 2451160819 | Phát triển Backend & AI (`BE/AI`) | `QuyetNguyenHuu` | Phụ trách (`R`) thiết kế CSDL (`1.3.2`), luồng/prompt AI (`1.3.3`), Backend API (`1.4.1`), mô-đun AI (`1.4.2`) và đồng đóng gói `1.6.1` |
-| 4 | Cao Thanh Tùng | 2451160846 | Phát triển Frontend & UI/UX (`FE/UI`) | `TungCao` | Phụ trách (`R`) kiến trúc & UI/UX (`1.3.1`), Frontend & tích hợp API (`1.4.3`) và đồng đóng gói `1.6.1` |
+| 4 | Cao Thanh Tùng | 2451160846 | Phát triển Frontend & UI/UX (`FE/UI`) | `tung23062006-debug` | Phụ trách (`R`) kiến trúc & UI/UX (`1.3.1`), Frontend & tích hợp API (`1.4.3`) và đồng đóng gói `1.6.1` |
 | 5 | Trịnh Thị Thanh Thư | 2451160832 | Kiểm thử & Đảm bảo chất lượng (`QA`) | `TrinhThiThanhThu1508` | Phụ trách (`R`) toàn bộ giai đoạn `M1.5` (`1.5.1–1.5.3`: Test Plan, Test Case, kiểm thử tích hợp/AI, UAT) |
-| 6 | Nguyễn Văn Đa | 2451160753 | Chi phí, Rủi ro & Báo cáo (`CR`) | `Nguyen Van Da` | Phụ trách (`R`) lập kế hoạch/chi phí/nhân lực (`1.1.2`), giám sát rủi ro (`1.1.3`), báo cáo NCKH (`1.6.2`) và đồng chủ trì slide (`1.6.3`) |
+| 6 | Nguyễn Văn Đa | 2451160753 | Chi phí, Rủi ro & Báo cáo (`CR`) | `vanda66httt1` | Phụ trách (`R`) lập kế hoạch/chi phí/nhân lực (`1.1.2`), giám sát rủi ro (`1.1.3`), báo cáo NCKH (`1.6.2`) và đồng chủ trì slide (`1.6.3`) |
 
 ---
 
@@ -94,26 +94,26 @@ Toàn bộ 6 giai đoạn từ `03_wbs_phan_ra_cong_viec.md` được cấu hìn
 
 ### 4.2. Bảng tổng hợp 18 Issues trên GitHub Projects
 
-| Issue | WBS | Tiêu đề GitHub Issue | Milestone | Assignees (`R` chính & Hỗ trợ) | Labels | Priority | Estimate sơ bộ (h) | Start Date | Target Date |
+| Issue | WBS | Tiêu đề GitHub Issue | Milestone | Assignees trên GitHub | Labels | Priority | Estimate (`E` PERT - Task 03) | Start Date | Target Date |
 | :-: | :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| **#01** | `1.1.1` | `[1.1.1] Lập Project Charter và Tuyên bố phạm vi` | `M1.1` | `Anpham66HTTT1`, `LanLann2503` | `wbs:1.1`, `type:doc` | `P0 - Critical` | `14` | `2026-12-07` | `2026-12-20` |
-| **#02** | `1.1.2` | `[1.1.2] Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực` | `M1.1` | `Nguyen Van Da`, `LanLann2503` | `wbs:1.1`, `type:doc` | `P0 - Critical` | `16` | `2026-12-07` | `2026-12-20` |
-| **#03** | `1.1.3` | `[1.1.3] Giám sát tiến độ, họp nhóm và quản lý rủi ro` | `M1.1` | `LanLann2503`, `Nguyen Van Da` | `wbs:1.1`, `type:doc` | `P1 - High` | `36` | `2026-12-07` | `2027-03-28` |
-| **#04** | `1.2.1` | `[1.2.1] Khảo sát nhu cầu sinh viên và tổng quan nghiên cứu` | `M1.2` | `Anpham66HTTT1`, `Nguyen Van Da` | `wbs:1.2`, `type:doc` | `P1 - High` | `20` | `2026-12-14` | `2026-12-27` |
-| **#05** | `1.2.2` | `[1.2.2] Phân tích yêu cầu chức năng và phi chức năng` | `M1.2` | `Anpham66HTTT1`, `LanLann2503` | `wbs:1.2`, `type:doc` | `P0 - Critical` | `16` | `2026-12-28` | `2027-01-10` |
-| **#06** | `1.2.3` | `[1.2.3] Xây dựng tài liệu đặc tả yêu cầu phần mềm (SRS)` | `M1.2` | `Anpham66HTTT1`, `Nguyen Van Da` | `wbs:1.2`, `type:doc` | `P0 - Critical` | `24` | `2027-01-04` | `2027-01-24` |
-| **#07** | `1.3.1` | `[1.3.1] Thiết kế kiến trúc tổng thể hệ thống và giao diện (UI/UX)` | `M1.3` | `TungCao`, `Anpham66HTTT1` | `wbs:1.3`, `type:design` | `P0 - Critical` | `28` | `2027-01-11` | `2027-02-07` |
-| **#08** | `1.3.2` | `[1.3.2] Thiết kế cơ sở dữ liệu (người dùng, môn học, lịch, tiến độ)` | `M1.3` | `QuyetNguyenHuu`, `Anpham66HTTT1` | `wbs:1.3`, `type:design` | `P0 - Critical` | `20` | `2027-01-11` | `2027-01-31` |
-| **#09** | `1.3.3` | `[1.3.3] Thiết kế luồng gợi ý và thuật toán/prompt AI cá nhân hóa` | `M1.3` | `QuyetNguyenHuu`, `LanLann2503`, `Anpham66HTTT1` | `wbs:1.3`, `type:ai`, `risk:high` | `P0 - Critical` | `28` | `2027-01-18` | `2027-02-07` |
-| **#10** | `1.4.1` | `[1.4.1] Xây dựng Backend API và quản lý dữ liệu học tập` | `M1.4` | `QuyetNguyenHuu`, `LanLann2503`, `TungCao` | `wbs:1.4`, `type:backend`, `risk:high` | `P0 - Critical` | `43` | `2027-02-01` | `2027-02-28` |
-| **#11** | `1.4.2` | `[1.4.2] Xây dựng mô-đun AI tạo và điều chỉnh kế hoạch cá nhân hóa` | `M1.4` | `QuyetNguyenHuu`, `LanLann2503`, `TrinhThiThanhThu1508` | `wbs:1.4`, `type:ai`, `risk:high` | `P0 - Critical` | `46` | `2027-02-08` | `2027-03-14` |
-| **#12** | `1.4.3` | `[1.4.3] Xây dựng Frontend Web/App và tích hợp giao diện với API` | `M1.4` | `TungCao`, `LanLann2503` | `wbs:1.4`, `type:frontend`, `risk:high` | `P0 - Critical` | `44` | `2027-02-08` | `2027-03-14` |
-| **#13** | `1.5.1` | `[1.5.1] Lập kế hoạch kiểm thử và xây dựng bộ Test Case` | `M1.5` | `TrinhThiThanhThu1508`, `Anpham66HTTT1` | `wbs:1.5`, `type:qa` | `P1 - High` | `19` | `2027-01-25` | `2027-02-14` |
-| **#14** | `1.5.2` | `[1.5.2] Kiểm thử chức năng, tích hợp API và chất lượng gợi ý AI` | `M1.5` | `TrinhThiThanhThu1508`, `QuyetNguyenHuu`, `TungCao` | `wbs:1.5`, `type:qa`, `risk:high` | `P0 - Critical` | `32` | `2027-02-22` | `2027-03-14` |
-| **#15** | `1.5.3` | `[1.5.3] Đánh giá thử nghiệm với nhóm sinh viên mẫu (UAT) và sửa lỗi` | `M1.5` | `TrinhThiThanhThu1508`, `Nguyen Van Da`, `Anpham66HTTT1` | `wbs:1.5`, `type:qa`, `risk:high` | `P1 - High` | `30` | `2027-03-15` | `2027-03-28` |
-| **#16** | `1.6.1` | `[1.6.1] Đóng gói môi trường, dữ liệu mẫu và chuẩn bị kịch bản Demo` | `M1.6` | `TungCao`, `QuyetNguyenHuu` | `wbs:1.6`, `type:backend`, `type:frontend` | `P1 - High` | `20` | `2027-03-15` | `2027-03-28` |
-| **#17** | `1.6.2` | `[1.6.2] Viết báo cáo tổng kết đề tài NCKH và hướng dẫn sử dụng` | `M1.6` | `Nguyen Van Da`, `LanLann2503` | `wbs:1.6`, `type:doc` | `P0 - Critical` | `38` | `2027-01-25` | `2027-03-28` |
-| **#18** | `1.6.3` | `[1.6.3] Chuẩn bị slide thuyết trình và nghiệm thu dự án` | `M1.6` | `Nguyen Van Da`, `Anpham66HTTT1` | `wbs:1.6`, `type:doc` | `P2 - Medium` | `18` | `2027-03-15` | `2027-03-28` |
+| **#1** | `1.1.1` | `[1.1.1] Lập Project Charter và Tuyên bố phạm vi` | `M1.1` | `Anpham66HTTT1`, `LanLann2503` | `wbs:1.1`, `type:doc` | `P0 - Critical` | `8.33` *(sơ bộ: 14)* | `2026-12-07` | `2026-12-20` |
+| **#2** | `1.1.2` | `[1.1.2] Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực` | `M1.1` | `vanda66httt1`, `LanLann2503` | `wbs:1.1`, `type:doc` | `P0 - Critical` | `10.33` *(sơ bộ: 16)* | `2026-12-07` | `2026-12-20` |
+| **#3** | `1.1.3` | `[1.1.3] Giám sát tiến độ, họp nhóm và quản lý rủi ro` | `M1.1` | `LanLann2503`, `vanda66httt1` | `wbs:1.1`, `type:doc` | `P1 - High` | `14.00` *(sơ bộ: 36)* | `2026-12-07` | `2027-03-28` |
+| **#4** | `1.2.1` | `[1.2.1] Khảo sát nhu cầu sinh viên và tổng quan nghiên cứu` | `M1.2` | `Anpham66HTTT1`, `vanda66httt1` | `wbs:1.2`, `type:doc` | `P1 - High` | `12.00` *(sơ bộ: 20)* | `2026-12-14` | `2026-12-27` |
+| **#5** | `1.2.2` | `[1.2.2] Phân tích yêu cầu chức năng và phi chức năng` | `M1.2` | `Anpham66HTTT1`, `LanLann2503` | `wbs:1.2`, `type:doc` | `P0 - Critical` | `8.33` *(sơ bộ: 16)* | `2026-12-28` | `2027-01-10` |
+| **#6** | `1.2.3` | `[1.2.3] Xây dựng tài liệu đặc tả yêu cầu phần mềm (SRS)` | `M1.2` | `Anpham66HTTT1`, `vanda66httt1` | `wbs:1.2`, `type:doc` | `P0 - Critical` | `14.33` *(sơ bộ: 24)* | `2027-01-04` | `2027-01-24` |
+| **#7** | `1.3.1` | `[1.3.1] Thiết kế kiến trúc tổng thể hệ thống và giao diện (UI/UX)` | `M1.3` | `tung23062006-debug`, `Anpham66HTTT1` | `wbs:1.3`, `type:design` | `P0 - Critical` | `16.33` *(sơ bộ: 28)* | `2027-01-11` | `2027-02-07` |
+| **#8** | `1.3.2` | `[1.3.2] Thiết kế cơ sở dữ liệu (người dùng, môn học, lịch, tiến độ)` | `M1.3` | `QuyetNguyenHuu`, `Anpham66HTTT1` | `wbs:1.3`, `type:design` | `P0 - Critical` | `10.33` *(sơ bộ: 20)* | `2027-01-11` | `2027-01-31` |
+| **#9** | `1.3.3` | `[1.3.3] Thiết kế luồng gợi ý và thuật toán/prompt AI cá nhân hóa` | `M1.3` | `QuyetNguyenHuu`, `LanLann2503`, `Anpham66HTTT1` | `wbs:1.3`, `type:ai`, `risk:high` | `P0 - Critical` | `15.00` *(sơ bộ: 28)* | `2027-01-18` | `2027-02-07` |
+| **#10** | `1.4.1` | `[1.4.1] Xây dựng Backend API và quản lý dữ liệu học tập` | `M1.4` | `QuyetNguyenHuu`, `LanLann2503`, `tung23062006-debug` | `wbs:1.4`, `type:backend`, `risk:high` | `P0 - Critical` | `22.33` *(sơ bộ: 43)* | `2027-02-01` | `2027-02-28` |
+| **#11** | `1.4.2` | `[1.4.2] Xây dựng mô-đun AI tạo và điều chỉnh kế hoạch cá nhân hóa` | `M1.4` | `QuyetNguyenHuu`, `LanLann2503`, `TrinhThiThanhThu1508` | `wbs:1.4`, `type:ai`, `risk:high` | `P0 - Critical` | `21.00` *(sơ bộ: 46)* | `2027-02-08` | `2027-03-14` |
+| **#12** | `1.4.3` | `[1.4.3] Xây dựng Frontend Web/App và tích hợp giao diện với API` | `M1.4` | `tung23062006-debug`, `LanLann2503` | `wbs:1.4`, `type:frontend`, `risk:high` | `P0 - Critical` | `25.00` *(sơ bộ: 44)* | `2027-02-08` | `2027-03-14` |
+| **#13** | `1.5.1` | `[1.5.1] Lập kế hoạch kiểm thử và xây dựng bộ Test Case` | `M1.5` | `TrinhThiThanhThu1508`, `Anpham66HTTT1` | `wbs:1.5`, `type:qa` | `P1 - High` | `8.33` *(sơ bộ: 19)* | `2027-01-25` | `2027-02-14` |
+| **#14** | `1.5.2` | `[1.5.2] Kiểm thử chức năng, tích hợp API và chất lượng gợi ý AI` | `M1.5` | `TrinhThiThanhThu1508`, `QuyetNguyenHuu`, `tung23062006-debug` | `wbs:1.5`, `type:qa`, `risk:high` | `P0 - Critical` | `14.67` *(sơ bộ: 32)* | `2027-02-22` | `2027-03-14` |
+| **#15** | `1.5.3` | `[1.5.3] Đánh giá thử nghiệm với nhóm sinh viên mẫu (UAT) và sửa lỗi` | `M1.5` | `TrinhThiThanhThu1508`, `vanda66httt1`, `Anpham66HTTT1` | `wbs:1.5`, `type:qa`, `risk:high` | `P1 - High` | `12.67` *(sơ bộ: 30)* | `2027-03-15` | `2027-03-28` |
+| **#16** | `1.6.1` | `[1.6.1] Đóng gói môi trường, dữ liệu mẫu và chuẩn bị kịch bản Demo` | `M1.6` | `tung23062006-debug`, `QuyetNguyenHuu` | `wbs:1.6`, `type:backend`, `type:frontend` | `P1 - High` | `10.00` *(sơ bộ: 20)* | `2027-03-15` | `2027-03-28` |
+| **#17** | `1.6.2` | `[1.6.2] Viết báo cáo tổng kết đề tài NCKH và hướng dẫn sử dụng` | `M1.6` | `vanda66httt1`, `LanLann2503` | `wbs:1.6`, `type:doc` | `P0 - Critical` | `16.33` *(sơ bộ: 38)* | `2027-01-25` | `2027-03-28` |
+| **#18** | `1.6.3` | `[1.6.3] Chuẩn bị slide thuyết trình và nghiệm thu dự án` | `M1.6` | `vanda66httt1`, `Anpham66HTTT1` | `wbs:1.6`, `type:doc` | `P2 - Medium` | `8.33` *(sơ bộ: 18)* | `2027-03-15` | `2027-03-28` |
 
 ---
 

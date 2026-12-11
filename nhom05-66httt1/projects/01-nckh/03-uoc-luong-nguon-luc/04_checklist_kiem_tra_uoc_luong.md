@@ -4,8 +4,8 @@
 - **Đề tài NCKH:** Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
 - **Nhiệm vụ:** Nhiệm vụ 03 (Task 03) — Ước lượng nguồn lực và Đánh giá nguồn lực dự án NCKH
-- **Người rà soát:** Cao Thanh Tùng (MSV: `2451160846`)
-- **Ngày kiểm tra:** 09/12/2026
+- **Người rà soát:** Cao Thanh Tùng (`2451160846`) & Vũ Hương Lan (`2451160803`)
+- **Ngày kiểm tra:** 11/12/2026
 
 ---
 
@@ -15,14 +15,14 @@
 
 ### Nhóm A — Kiểm tra phạm vi và độ bao phủ ước lượng
 
-- [ ] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
-  - **Minh chứng / Vị trí đối chiếu:** Đã ước lượng đủ **18/18 gói WBS Cấp 3** (`1.1.1`–`1.6.3`) trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3 & 4). *(Lưu ý: cần điền bổ sung mã `Issue #` thực tế từ GitHub Projects thay cho `#...`).*
+- [x] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
+  - **Minh chứng / Vị trí đối chiếu:** Đã ước lượng đủ **18/18 gói WBS Cấp 3** (`1.1.1`–`1.6.3`) và điền đủ mã `#1`–`#18` trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3 & 4), khớp 1-1 với 18 GitHub Issues đang mở trên kho `LanLann2503/nhom05-66httt1` và `02-github-projects/01_ke_hoach_va_cau_hinh_github_projects.md`.
 - [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
-  - **Minh chứng / Vị trí đối chiếu:** Đã đưa vào bảng PERT trong `02_bang_uoc_luong_pert_wbs.md`: `1.1.3` (họp nhóm & rủi ro: `14.00h`), `1.5.3` (UAT & sửa lỗi: `12.67h`), `1.6.2` (viết báo cáo NCKH: `16.33h`), `1.6.3` (slide thuyết trình: `8.33h`).
+  - **Minh chứng / Vị trí đối chiếu:** Đã đưa vào bảng PERT trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3): `1.1.3` (họp nhóm & rủi ro: `14.00h`), `1.2.1` (thu thập & làm sạch dữ liệu khảo sát: `12.00h`), `1.4.2` & `1.4.3` (tích hợp hệ thống AI–BE–FE: `21.00h` + `25.00h`), `1.5.1–1.5.3` (kiểm thử, bug fixing & UAT: `35.67h`), `1.6.2` (viết báo cáo NCKH & HDSD: `16.33h`), `1.6.3` (slide thuyết trình & nghiệm thu: `8.33h`).
 - [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
-  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu `01-pham-vi-du-an/02_tuyen_bo_pham_vi.md` với 18 gói trong `02_bang_uoc_luong_pert_wbs.md` (0 hạng mục vi phạm).
+  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu `01-pham-vi-du-an/02_tuyen_bo_pham_vi.md` (Mục 4.2) với 18 gói trong `02_bang_uoc_luong_pert_wbs.md` (0 hạng mục vi phạm).
 - [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
-  - **Minh chứng / Vị trí đối chiếu:** 4 nhóm RBS trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 2) và phần ước lượng phi nhân sự, dự toán trong `02_bang_uoc_luong_pert_wbs.md` (Mục 5 & 6), thống nhất đơn vị `person-hours` và `VNĐ`.
+  - **Minh chứng / Vị trí đối chiếu:** 4 nhóm RBS trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 2), bảng phi nhân sự & dự toán trong `02_bang_uoc_luong_pert_wbs.md` (Mục 5 & 6) và chi tiết tại `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1–3); đã đồng bộ quy mô 6 thành viên và đơn vị `person-hours`, `VNĐ`.
 
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 
@@ -33,7 +33,7 @@
 - [x] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
   - **Minh chứng / Vị trí đối chiếu:** Cột `Cơ sở ước lượng (Basis of Estimates)` trong `02_bang_uoc_luong_pert_wbs.md` (Mục 3) giải trình cụ thể số trang, số API, số màn hình, số lượng Test Case.
 - [x] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
-  - **Minh chứng / Vị trí đối chiếu:** Áp dụng `Focus Factor = 0.75` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1); tách riêng dòng `Quỹ dự phòng rủi ro (15%)` = `37.15` giờ và `75.000 VNĐ` (chi phí trực tiếp) trong `02_bang_uoc_luong_pert_wbs.md` (Mục 4.1 & 6.3).
+  - **Minh chứng / Vị trí đối chiếu:** Áp dụng `Focus Factor = 0.75` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1); tách riêng dòng `Quỹ dự phòng rủi ro (15%)` = `37.15` giờ nhân lực, `105.000 VNĐ` chi phí trực tiếp và `2.828.813 VNĐ` nhân công quy đổi (`2.933.813 VNĐ` tổng dự phòng) đồng bộ giữa `02_bang_uoc_luong_pert_wbs.md` (Mục 4.1 & 6.3) và `05_du_toan_chi_phi_va_ha_tang.md` (Mục 3.3).
 
 ### Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
@@ -44,16 +44,16 @@
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
   - **Minh chứng / Vị trí đối chiếu:** `Skill Matrix` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3) và phân tích `Skill Gap` (Mục 3.1) + `SPOF` (Mục 3.2) trong `03_danh_gia_va_can_bang_nguon_luc.md` (chỉ rõ SPOF ở *LLM API & Prompt Engineering* và giải pháp *Pair Work*, *Backup*).
 - [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
-  - **Minh chứng / Vị trí đối chiếu:** Mục 4 trong `03_danh_gia_va_can_bang_nguon_luc.md`: xác nhận laptop `8–16 GB` RAM đáp ứng tốt, dữ liệu khảo sát/giả lập hợp pháp, ngân sách khả thi kèm phương án *Free Tier* & *Rule-based fallback*.
+  - **Minh chứng / Vị trí đối chiếu:** Mục 4 trong `03_danh_gia_va_can_bang_nguon_luc.md` và `05_du_toan_chi_phi_va_ha_tang.md` (Mục 3 & 4): xác nhận laptop `8–16 GB` RAM của 6 thành viên đáp ứng tốt, dữ liệu khảo sát/giả lập hợp pháp, ngân sách trực tiếp `805.000 VNĐ` gồm dự phòng (~`134.167 VNĐ`/thành viên) kèm phương án *Free Tier* & *Rule-based fallback*.
 
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
 - [ ] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng GitHub Projects (Task 02) đã cập nhật `Estimate = E` và `Start Date` / `Target Date` khớp với `02_bang_uoc_luong_pert_wbs.md` và `03_danh_gia_va_can_bang_nguon_luc.md`.
-- [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
-  - **Minh chứng / Vị trí đối chiếu:** Lịch sử commit trên nhánh `nhom05-66httt1` đối chiếu với `danhsachnhom.md`.
-- [ ] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
-  - **Minh chứng / Vị trí đối chiếu:** Kiểm tra `git status` và lịch sử nhánh `nhom05-66httt1` trước khi push.
+  - **Minh chứng / Vị trí đối chiếu:** Qua GitHub API của `LanLann2503/nhom05-66httt1`, đã tạo đủ 6 Milestones và 18 Issues (`#1`–`#18`) với đầy đủ `Assignees`; bảng `02-github-projects/01_ke_hoach_va_cau_hinh_github_projects.md` và `03_` (Mục 5.4) đã đồng bộ số liệu `E` (`247.67h`) và `Start/Target Date`. *(Nhóm trưởng kiểm tra lần cuối cột `Estimate (h)` trên giao diện web ProjectV2 Board rồi đánh dấu `[x]`).*
+- [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
+  - **Minh chứng / Vị trí đối chiếu:** Kiểm tra `git log` nhánh `nhom05-66httt1` — đủ `6/6` thành viên có commit `[task03]`: `AnPham` (`6bc0ff0`), `QuyetNguyenHuu` (`5976a06`), `TungCao` (`7b7da85`, `045b0c7`, `5dacd8e`), `Thanh Thư` (`ac44b69`), `Nguyen Van Da` (`f71074b`), `Vũ Hương Lan` (`d3cb1b8`, `da6555d`, `621d399`, `f3d30fd`, `48746a7`). *(Lưu ý: `Thanh Thư` kiểm tra trên GitHub trang Commits xem email `2451160832-design@e.tlu.edu.vn` đã liên kết đúng vào tài khoản GitHub cá nhân).*
+- [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
+  - **Minh chứng / Vị trí đối chiếu:** Kiểm tra `origin/main` chỉ có commit khởi tạo `c295a41`; `git diff origin/main -- README.md .gitignore _template_nhom` không có thay đổi; `git ls-files` không chứa tệp rác/tệp nén/thư viện phụ thuộc.
 
 ---
 
@@ -61,10 +61,10 @@
 
 | Nhóm tiêu chí | Số tiêu chí đạt | Tổng số | Ghi chú |
 | :--- | :---: | :---: | :--- |
-| Nhóm A — Phạm vi và độ bao phủ | `3 / 4` | 4 | Còn `C01` (chờ điền mã `Issue #` vào file `02`) |
-| Nhóm B — Phương pháp và độ tin cậy | `4 / 4` | 4 | Đã kiểm tra đủ trên `01`, `02` |
-| Nhóm C — Năng lực và cân bằng tải | `4 / 4` | 4 | Đã kiểm tra đủ `C09–C12` trên `01`, `03` |
-| Nhóm D — Đồng bộ GitHub & kỷ luật Git | `0 / 3` | 3 | Kiểm tra trước khi nộp bài |
-| **TỔNG CỘNG** | **`11 / 15`** | **15** | |
+| Nhóm A — Phạm vi và độ bao phủ | `4 / 4` | 4 | Đã điền đủ `#1`–`#18` và đồng bộ tệp `05_` |
+| Nhóm B — Phương pháp và độ tin cậy | `4 / 4` | 4 | Đã đồng bộ dự phòng `15%` trên `01_`, `02_`, `05_` |
+| Nhóm C — Năng lực và cân bằng tải | `4 / 4` | 4 | Đã kiểm tra đủ `C09–C12` trên `01_`, `03_`, `05_` |
+| Nhóm D — Đồng bộ GitHub & kỷ luật Git | `2 / 3` | 3 | Đạt `C14`, `C15`; chỉ còn xác nhận `Estimate` trên giao diện web ProjectV2 (`C13`) |
+| **TỔNG CỘNG** | **`14 / 15`** | **15** | |
 
-- **Kết luận:** *(Cập nhật thành "Đạt yêu cầu, sẵn sàng nộp" sau khi 15/15 tiêu chí được kiểm tra và đánh dấu `[x]`)*
+- **Kết luận:** Hồ sơ tài liệu Task 03 đã đồng bộ và đạt chuẩn nghiệm thu; chuyển sang **"Đạt yêu cầu, sẵn sàng nộp"** ngay sau khi Nhóm trưởng xác nhận cột `Estimate (h)` trên giao diện web GitHub Projects Board (`C13`) và đẩy commit đồng bộ cuối cùng.

@@ -98,9 +98,7 @@ Khi đối chiếu **Demand theo từng giai đoạn** (`02_`) với **Capacity 
    - Dữ liệu môn học, thời khóa biểu và deadline phục vụ kiểm thử thuật toán là dữ liệu giả lập chuẩn theo chương trình đào tạo `66HTTT1` hoặc do người dùng tự nhập; không truy cập trái phép hệ thống SIS/LMS của trường (đảm bảo đúng ranh giới *Out-of-Scope*).
 3. **Tính khả thi về Ngân sách & Chi phí API:** **Đạt (Trong khả năng chi trả sinh viên).**
    - Ước lượng lưu lượng ~`2–5 triệu tokens` trong suốt phát triển và UAT có thể xử lý phần lớn bằng **Gemini API Free Tier** (`0 VNĐ`), kết hợp thuật toán xếp lịch **Rule-based / Heuristic fallback** để hệ thống vẫn lập lịch hợp lệ khi hết quota hoặc mất mạng.
-   - **Lưu ý rà soát chéo số liệu giữa các tệp (cần thống nhất trước khi chốt Checklist `C04`, `C08`):**
-     - *Số lượng thành viên trong `05_`*: `05_du_toan_chi_phi_va_ha_tang.md` đang ghi **5 thành viên / 5 máy** và chia ngân sách theo 5 người (`805.000 / 5 = 161.000 VNĐ/người`), trong khi danh sách nhóm (`danhsachnhom.md`), `01_` và `02_` có đủ **6 thành viên / 6 máy**.
-     - *Chi phí trực tiếp & đơn giá nhân công quy đổi*: `02_` dự toán chi phí trực tiếp cơ sở là **`500.000 VNĐ`** (`575.000 VNĐ` sau 15% dự phòng; đơn giá nhân công `65k–90k/giờ`), trong khi `05_` dự toán **`700.000 VNĐ`** (`805.000 VNĐ` sau 15% dự phòng, thêm mục tên miền `100k` và nâng mức dự phòng API/hosting; đơn giá nhân công `50k–70k/giờ`), và `01_` ghi đơn giá tham chiếu `45k–50k/giờ`. Dù cả hai mức ngân sách trực tiếp (`575.000 – 805.000 VNĐ`, tương ứng ~`96.000 – 134.000 VNĐ/người` khi chia 6 thành viên) đều rất khả thi, nhóm cần thống nhất lại 1 bảng đơn giá & tổng chi phí chung giữa `01_`, `02_` và `05_` khi rà soát `04_checklist_kiem_tra_uoc_luong.md`.
+   - **Trạng thái kiểm tra đồng bộ tài liệu (`01_`, `02_`, `05_`):** Đã thống nhất đồng bộ 100% quy mô **6 thành viên / 6 máy**, khung đơn giá nhân công quy đổi (`65.000 – 90.000 VNĐ/giờ` cho cả 6 vai trò gồm `PM`), chi phí trực tiếp cơ sở **`700.000 VNĐ`** (`805.000 VNĐ` sau `15%` dự phòng ≈ `134.167 VNĐ/thành viên`) và tổng dự toán quy đổi **`22.492.563 VNĐ`**.
 
 ---
 
@@ -157,25 +155,25 @@ Khi đối chiếu **Demand theo từng giai đoạn** (`02_`) với **Capacity 
 
 ### 5.4. Bảng đồng bộ `Estimate` & `Start/Target Date` lên GitHub Projects (Task 02)
 
-Trong `02-github-projects/01_ke_hoach_va_cau_hinh_github_projects.md`, các Issue hiện đang dùng `Estimate sơ bộ` (`492h` tổng cộng). Sau Task 03, cần cập nhật lại trường `Estimate (h)` trên GitHub Projects khớp với giá trị `E` của PERT (`247.67h`) và giữ nguyên cặp `Start Date` – `Target Date` đã cân bằng như sau:
+Trong `02-github-projects/01_ke_hoach_va_cau_hinh_github_projects.md`, toàn bộ 18 Issues (`#1`–`#18`) và 6 Milestones (`M1.1`–`M1.6`) đã được khởi tạo trên kho `LanLann2503/nhom05-66httt1` với đầy đủ `Assignees` thực tế (`LanLann2503`, `Anpham66HTTT1`, `QuyetNguyenHuu`, `tung23062006-debug`, `TrinhThiThanhThu1508`, `vanda66httt1`) và cặp `Start Date` – `Target Date` sau cân bằng tải (`2026-12-07` → `2027-03-28`). Dưới đây là bảng đối chiếu giá trị `Estimate (h)` chuẩn PERT (`247.67h`) cần kiểm tra khớp 100% trên giao diện GitHub Project Board (ProjectV2):
 
-| Issue | Mã WBS | Assignees sau cân bằng tải | Estimate sơ bộ (`Task 02`) | **Estimate PERT `E` mới (`Task 03`)** | `Start Date` | `Target Date` | Đồng bộ GitHub Projects |
+| Issue | Mã WBS | Assignees trên GitHub | Estimate sơ bộ (`Task 02`) | **Estimate PERT `E` mới (`Task 03`)** | `Start Date` | `Target Date` | Trạng thái đồng bộ |
 | :-: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **#01** | `1.1.1` | `Anpham66HTTT1`, `LanLann2503` | `14` | **`8.33`** | `2026-12-07` | `2026-12-20` | `[ ]` Chờ cập nhật trên Board |
-| **#02** | `1.1.2` | `Nguyen Van Da`, `LanLann2503` | `16` | **`10.33`** | `2026-12-07` | `2026-12-20` | `[ ]` Chờ cập nhật trên Board |
-| **#03** | `1.1.3` | `LanLann2503`, `Nguyen Van Da` | `36` | **`14.00`** | `2026-12-07` | `2027-03-28` | `[ ]` Chờ cập nhật trên Board |
-| **#04** | `1.2.1` | `Anpham66HTTT1`, `TrinhThiThanhThu1508`, `Nguyen Van Da` | `20` | **`12.00`** | `2026-12-14` | `2026-12-27` | `[ ]` Chờ cập nhật trên Board |
-| **#05** | `1.2.2` | `Anpham66HTTT1`, `LanLann2503` | `16` | **`8.33`** | `2026-12-28` | `2027-01-10` | `[ ]` Chờ cập nhật trên Board |
-| **#06** | `1.2.3` | `Anpham66HTTT1`, `Nguyen Van Da` | `24` | **`14.33`** | `2027-01-04` | `2027-01-24` | `[ ]` Chờ cập nhật trên Board |
-| **#07** | `1.3.1` | `TungCao`, `Anpham66HTTT1` | `28` | **`16.33`** | `2027-01-11` | `2027-02-07` | `[ ]` Chờ cập nhật trên Board |
-| **#08** | `1.3.2` | `QuyetNguyenHuu`, `Anpham66HTTT1` | `20` | **`10.33`** | `2027-01-11` | `2027-01-31` | `[ ]` Chờ cập nhật trên Board |
-| **#09** | `1.3.3` | `QuyetNguyenHuu`, `LanLann2503`, `Anpham66HTTT1` | `28` | **`15.00`** | `2027-01-18` | `2027-02-07` | `[ ]` Chờ cập nhật trên Board |
-| **#10** | `1.4.1` | `QuyetNguyenHuu`, `LanLann2503`, `TungCao` | `43` | **`22.33`** | `2027-02-01` | `2027-02-28` | `[ ]` Chờ cập nhật trên Board |
-| **#11** | `1.4.2` | `QuyetNguyenHuu`, `LanLann2503`, `TrinhThiThanhThu1508` | `46` | **`21.00`** | `2027-02-08` | `2027-03-14` | `[ ]` Chờ cập nhật trên Board |
-| **#12** | `1.4.3` | `TungCao`, `LanLann2503` | `44` | **`25.00`** | `2027-02-08` | `2027-03-14` | `[ ]` Chờ cập nhật trên Board |
-| **#13** | `1.5.1` | `TrinhThiThanhThu1508`, `Anpham66HTTT1` | `19` | **`8.33`** | `2027-01-25` | `2027-02-14` | `[ ]` Chờ cập nhật trên Board |
-| **#14** | `1.5.2` | `TrinhThiThanhThu1508`, `QuyetNguyenHuu`, `TungCao` | `32` | **`14.67`** | `2027-02-22` | `2027-03-14` | `[ ]` Chờ cập nhật trên Board |
-| **#15** | `1.5.3` | `TrinhThiThanhThu1508`, `Anpham66HTTT1`, `Nguyen Van Da` | `30` | **`12.67`** | `2027-03-15` | `2027-03-28` | `[ ]` Chờ cập nhật trên Board |
-| **#16** | `1.6.1` | `TungCao`, `QuyetNguyenHuu` | `20` | **`10.00`** | `2027-03-15` | `2027-03-28` | `[ ]` Chờ cập nhật trên Board |
-| **#17** | `1.6.2` | `Nguyen Van Da`, `LanLann2503` | `38` | **`16.33`** | `2027-01-25` | `2027-03-28` | `[ ]` Chờ cập nhật trên Board |
-| **#18** | `1.6.3` | `Nguyen Van Da`, `Anpham66HTTT1` | `18` | **`8.33`** | `2027-03-15` | `2027-03-28` | `[ ]` Chờ cập nhật trên Board |
+| **#1** | `1.1.1` | `Anpham66HTTT1`, `LanLann2503` | `14` | **`8.33`** | `2026-12-07` | `2026-12-20` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#2** | `1.1.2` | `vanda66httt1`, `LanLann2503` | `16` | **`10.33`** | `2026-12-07` | `2026-12-20` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#3** | `1.1.3` | `LanLann2503`, `vanda66httt1` | `36` | **`14.00`** | `2026-12-07` | `2027-03-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#4** | `1.2.1` | `Anpham66HTTT1`, `vanda66httt1` *(hỗ trợ: `TrinhThiThanhThu1508`)* | `20` | **`12.00`** | `2026-12-14` | `2026-12-27` | Đã khớp Issue/Dates; xác nhận `Estimate` trên Board |
+| **#5** | `1.2.2` | `Anpham66HTTT1`, `LanLann2503` | `16` | **`8.33`** | `2026-12-28` | `2027-01-10` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#6** | `1.2.3` | `Anpham66HTTT1`, `vanda66httt1` | `24` | **`14.33`** | `2027-01-04` | `2027-01-24` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#7** | `1.3.1` | `tung23062006-debug`, `Anpham66HTTT1` | `28` | **`16.33`** | `2027-01-11` | `2027-02-07` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#8** | `1.3.2` | `QuyetNguyenHuu`, `Anpham66HTTT1` | `20` | **`10.33`** | `2027-01-11` | `2027-01-31` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#9** | `1.3.3` | `QuyetNguyenHuu`, `LanLann2503`, `Anpham66HTTT1` | `28` | **`15.00`** | `2027-01-18` | `2027-02-07` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#10** | `1.4.1` | `QuyetNguyenHuu`, `LanLann2503`, `tung23062006-debug` | `43` | **`22.33`** | `2027-02-01` | `2027-02-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#11** | `1.4.2` | `QuyetNguyenHuu`, `LanLann2503`, `TrinhThiThanhThu1508` | `46` | **`21.00`** | `2027-02-08` | `2027-03-14` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#12** | `1.4.3` | `tung23062006-debug`, `LanLann2503` | `44` | **`25.00`** | `2027-02-08` | `2027-03-14` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#13** | `1.5.1` | `TrinhThiThanhThu1508`, `Anpham66HTTT1` | `19` | **`8.33`** | `2027-01-25` | `2027-02-14` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#14** | `1.5.2` | `TrinhThiThanhThu1508`, `QuyetNguyenHuu`, `tung23062006-debug` | `32` | **`14.67`** | `2027-02-22` | `2027-03-14` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#15** | `1.5.3` | `TrinhThiThanhThu1508`, `Anpham66HTTT1`, `vanda66httt1` | `30` | **`12.67`** | `2027-03-15` | `2027-03-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#16** | `1.6.1` | `tung23062006-debug`, `QuyetNguyenHuu` | `20` | **`10.00`** | `2027-03-15` | `2027-03-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#17** | `1.6.2` | `vanda66httt1`, `LanLann2503` | `38` | **`16.33`** | `2027-01-25` | `2027-03-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |
+| **#18** | `1.6.3` | `vanda66httt1`, `Anpham66HTTT1` | `18` | **`8.33`** | `2027-03-15` | `2027-03-28` | Đã khớp Issue/Assignees/Dates; xác nhận `Estimate` trên Board |

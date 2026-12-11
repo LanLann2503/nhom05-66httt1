@@ -27,11 +27,14 @@
 
 | Hạng mục nguồn lực | Đơn vị | Đơn giá tham chiếu (VNĐ) | Ghi chú |
 | :--- | :--- | :---: | :--- |
-| Nhân công `PM` / `BA` / `Backend` / `Frontend` (sinh viên NCKH) | Giờ công (`person-hour`) | `50.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
-| Nhân công `QA/Tester` / `Chi phí & Rủi ro` | Giờ công (`person-hour`) | `45.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
-| Cloud Hosting & Database (môi trường Demo) | Tháng | `0` | Dùng gói Free Tier (Vercel, Render, Supabase) |
-| LLM API (Gemini API) | Gói / Tháng | `0 – 150.000` | Ưu tiên Free Tier; dự phòng gói trả phí mức thấp khi test UAT |
-| Khảo sát, in ấn báo cáo & slide bảo vệ NCKH | Trọn gói | `200.000` | Chi phí trực tiếp thực tế của nhóm |
+| Nhân công `PM` / `Frontend` (sinh viên NCKH) | Giờ công (`person-hour`) | `80.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
+| Nhân công `BA` (sinh viên NCKH) | Giờ công (`person-hour`) | `70.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
+| Nhân công `Backend & AI` (sinh viên NCKH) | Giờ công (`person-hour`) | `90.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
+| Nhân công `QA/Tester` / `Chi phí & Rủi ro` | Giờ công (`person-hour`) | `65.000` | Đơn giá quy đổi giả định để thực hành dự toán CNTT |
+| Cloud Hosting & Database (môi trường Demo) | Gói / Tháng | `0 – 150.000` | Ưu tiên Free Tier (Vercel, Render, Supabase); dự phòng `150.000 VNĐ` nếu cần nâng gói |
+| LLM API (Gemini API / OpenAI API) | Gói / Đợt | `0 – 250.000` | Ưu tiên Free Tier; dự phòng `250.000 VNĐ` khi test UAT/vượt rate limit |
+| Tên miền `.id.vn` / `.xyz` (tùy chọn Demo) | Năm | `0 – 100.000` | Ưu tiên `.id.vn` miễn phí cho sinh viên hoặc dùng subdomain miễn phí |
+| Khảo sát, in ấn báo cáo & slide bảo vệ NCKH | Trọn gói | `200.000` | Chi phí trực tiếp thực tế của nhóm (Tổng trực tiếp cơ sở `700.000 VNĐ`) |
 | **Quỹ dự phòng rủi ro (`Contingency Reserve`)** | **Tỷ lệ (%)** | **`15%`** | Áp dụng riêng trên tổng chi phí/nỗ lực dự kiến (`10% – 20%`) |
 
 ---
@@ -74,7 +77,7 @@
 
 ### 4.2. Bảng quỹ giờ khả dụng theo thành viên (Toàn dự án)
 
-- **Tổng thời gian thực hiện dự án:** `12` tuần (chia theo 6 giai đoạn WBS Cấp 2).
+- **Tổng thời gian thực hiện dự án:** `12` tuần làm việc hiệu dụng (trải trên khung `16` tuần dương lịch từ `07/12/2026` đến `28/03/2027` theo lịch GitHub Projects sau khi trừ thời gian thi học kỳ và nghỉ Tết Nguyên Đán, chia theo 6 giai đoạn WBS Cấp 2).
 
 | STT | Thành viên | Vai trò | Số tuần | Giờ rảnh/tuần (đã trừ lịch học/thi) | Focus Factor | Available Hours (Tổng dự án) | Ghi chú lịch bận / thi |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
