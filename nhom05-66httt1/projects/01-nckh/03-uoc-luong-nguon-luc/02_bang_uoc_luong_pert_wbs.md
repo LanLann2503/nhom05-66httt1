@@ -133,3 +133,4 @@ Mỗi gói công việc ở **WBS Cấp 3** (khớp 1-1 với `#Issue` trên Git
 | Chi phí cơ sở (`A` và `A + B`) | `700.000` | `19.558.750` |
 | **Khoản dự phòng rủi ro (Contingency Reserve — 15%)** | **`105.000`** | **`2.933.813`** |
 | **TỔNG DỰ TOÁN DỰ ÁN** | **`805.000`** | **`22.492.563`** |
+   
