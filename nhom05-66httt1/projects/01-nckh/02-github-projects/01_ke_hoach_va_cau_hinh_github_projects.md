@@ -7,6 +7,8 @@
 - **Giảng viên hướng dẫn NCKH:** ThS. Nguyễn Ngọc Quỳnh Châu (Bộ môn Hệ thống thông tin)
 - **Giảng viên học phần QLDA:** Đỗ Oanh Cường
 - **Kho lưu trữ Fork của nhóm:** `https://github.com/LanLann2503/nhom05-66httt1` (nhánh làm việc: `nhom05-66httt1`)
+- **URL tab Issues của kho Fork:** `https://github.com/LanLann2503/nhom05-66httt1/issues`
+- **URL GitHub Project (Public):** `https://github.com/users/LanLann2503/projects/11`
 - **Tài liệu đầu vào (Task 01):**
   - [01_tong_quan_va_muc_tieu.md](../01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md)
   - [02_tuyen_bo_pham_vi.md](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md)
@@ -34,6 +36,7 @@
 ### 2.1. Thông tin chung & 4 góc nhìn (Views) trên Project Board
 
 - **Tên Project:** `QLDA-NCKH | AI Study Planner (nhom05-66httt1)`
+- **URL GitHub Project (Public):** `https://github.com/users/LanLann2503/projects/11`
 - **Mô tả:** Quản lý tiến độ, phân công RACI, ước lượng giờ công và kiểm soát thay đổi phạm vi cho đề tài NCKH *"Xây dựng ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI"*.
 - **Cấu trúc 4 Views bắt buộc:**
   1. **View 1 — `Kanban Board` (Layout: Board):** Chia 5 cột theo trường `Status`: `Backlog` → `Ready` → `In Progress` → `In Review` → `Done`. Cho phép kéo-thả thẻ Issue theo trạng thái thực tế hàng tuần.
@@ -68,6 +71,42 @@
 | **Theo WBS Cấp 2** | `wbs:1.1`, `wbs:1.2`, `wbs:1.3`, `wbs:1.4`, `wbs:1.5`, `wbs:1.6` | `#1D76DB` | Lọc Issue theo 6 nhánh giai đoạn WBS |
 | **Theo loại việc** | `type:doc`, `type:design`, `type:backend`, `type:ai`, `type:frontend`, `type:qa` | `#0E8A16` | Phân loại tài liệu, thiết kế, lập trình, kiểm thử |
 | **Kiểm soát rủi ro & CR** | `risk:high`, `scope:change-request` | `#D93F0B` | Đánh dấu gói việc độ bất định cao hoặc có Change Request theo quy trình Task 01 |
+
+### 2.3. Nội dung Issue Template chuẩn (`.github/ISSUE_TEMPLATE/wbs_task_template.md`)
+
+Mọi Issue ánh xạ từ WBS Cấp 3 hoặc Change Request đều khởi tạo theo mẫu chuẩn dưới đây:
+
+```markdown
+---
+name: "WBS Work Package"
+about: "Mẫu chuẩn tạo GitHub Issue ánh xạ từ gói công việc WBS Cấp 3"
+title: "[X.Y.Z] <Tên gói công việc>"
+labels: ["wbs:X.Y"]
+assignees: ""
+---
+
+## 1. Thông tin gói công việc
+- **Mã WBS:** `X.Y.Z`
+- **Milestone:** `MX.Y - <Tên giai đoạn>`
+- **Phụ thuộc (Depends on):** `#<id>` (hoặc `Không`)
+- **Ước lượng (Estimate):** `<số giờ>h`
+- **Thời gian dự kiến:** `YYYY-MM-DD` → `YYYY-MM-DD`
+
+## 2. Phân công trách nhiệm (RACI)
+- **Responsible (R - Thực hiện chính):** `@<github-username>`
+- **Accountable (A - Phê duyệt):** `@LanLann2503`
+- **Consulted (C - Tham vấn):** `@<github-username>`
+- **Informed (I - Thông báo):** `@<github-username>`
+
+## 3. Mô tả công việc & Đầu ra dự kiến
+- **Mô tả:** <Mô tả ngắn gọn nhiệm vụ cần thực hiện theo Từ điển WBS>
+- **Đầu ra (Deliverables):** <Đường dẫn tệp/thư mục hoặc sản phẩm cần bàn giao>
+
+## 4. Tiêu chí hoàn thành (Definition of Done)
+- [ ] Hoàn thành đúng nội dung và đầu ra của gói công việc WBS `X.Y.Z`
+- [ ] Commit/PR tham chiếu đúng mã Issue (`Refs #<id>` hoặc `Closes #<id>`)
+- [ ] Đã được `PM` (`@LanLann2503`) hoặc thành viên liên quan review và xác nhận
+```
 
 ---
 
@@ -202,4 +241,22 @@ Mỗi Issue khi tạo trên GitHub cần điền đầy đủ **Mô tả công v
 3. Truy cập `https://github.com/LanLann2503/nhom05-66httt1/issues` → Tạo đủ 18 Issues (`#01`–`#18`), gán `Milestone`, `Assignees`, `Labels` và dán Checklist DoD tương ứng từ mục `5`.
 4. Tạo **GitHub Project** (tab **Projects → New project → Board/Table**), liên kết kho `LanLann2503/nhom05-66httt1`, thêm đủ 6 Custom Fields (`2.2.A`), 4 Views (`2.1`) và add đủ 18 Issues vào Board.
 5. Sau khi hoàn thành **Nhiệm vụ 03**, kiểm tra lại và đảm bảo các trường `Estimate (h)`, `Start Date`, `Target Date` trên Project Board khớp 100% với bảng kết quả PERT sau cân bằng tải.
+
+---
+
+## 7. Ảnh Chụp Màn Hình Minh Họa (`images/`)
+
+> **Lưu ý:** Lưu đầy đủ 4 ảnh chụp màn hình rõ nét (mỗi ảnh không vượt quá `2 MB`) vào thư mục `images/` ngang cấp với tài liệu này để hiển thị trực tiếp bên dưới.
+
+### 7.1. Giao diện Table View (`WBS Master Table`)
+![Table View](images/table_view.png)
+
+### 7.2. Giao diện Board View (`Kanban Board`)
+![Board View](images/board_view.png)
+
+### 7.3. Giao diện Roadmap View (`Project Roadmap`)
+![Roadmap View](images/roadmap_view.png)
+
+### 7.4. Mẫu Issue đang Review / Đầy đủ thông tin (`Issue Review Sample`)
+![Issue Review Sample](images/issue_review_sample.png)
 
