@@ -23,6 +23,8 @@ Mỗi gói công việc ở **WBS Cấp 3** (khớp 1-1 với `#Issue` trên Git
 - **Công thức tính toán:**
   - Giá trị kỳ vọng: $E = \frac{O + 4M + P}{6}$
   - Độ lệch chuẩn (mức độ bất định): $\sigma = \frac{P - O}{6}$
+  - Phương sai từng gói: $V_i = \sigma_i^2 = \left(\frac{P - O}{6}\right)^2$
+  - Độ lệch chuẩn tổng toàn dự án: $\sigma_{\text{tổng}} = \sqrt{\sum V_i}$
 - **Ngưỡng cảnh báo rủi ro tiến độ:**
   - `Thấp`: $\sigma \le 1.5$ giờ
   - `Trung bình`: $1.5 < \sigma \le 2.2$ giờ
@@ -34,26 +36,26 @@ Mỗi gói công việc ở **WBS Cấp 3** (khớp 1-1 với `#Issue` trên Git
 
 > **Lưu ý:** Cột `Issue #` đã được đối chiếu 1-1 với 18 Issues (`#1`–`#18`) trên kho GitHub `LanLann2503/nhom05-66httt1` và tài liệu `02-github-projects/01_ke_hoach_va_cau_hinh_github_projects.md`.
 
-| Mã WBS | Tên gói công việc | Issue # | Người phụ trách (`R`) | O | M | P | E (giờ) | $\sigma$ | Cơ sở ước lượng (Basis of Estimates) | Cảnh báo rủi ro |
-| :--- | :--- | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :--- | :---: |
-| **1.1.1** | Lập Project Charter và Tuyên bố phạm vi | `#1` | Phạm Trường An (`BA`) | 6 | 8 | 12 | 8.33 | 1.00 | 2 tài liệu đặc tả (~8–10 trang) + 2 buổi họp thống nhất phạm vi với PM & nhóm | Thấp |
-| **1.1.2** | Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực | `#2` | Nguyễn Văn Đa (`CR`) | 8 | 10 | 14 | 10.33 | 1.00 | Phân rã 18 gói WBS, dựng sơ đồ Gantt, lập RACI và bảng dự toán sơ bộ | Thấp |
-| **1.1.3** | Giám sát tiến độ, họp nhóm và quản lý rủi ro *(công việc ẩn)* | `#3` | Nguyễn Văn Đa (`CR`) | 10 | 14 | 18 | 14.00 | 1.33 | Họp định kỳ ~1.5h/tuần × 8 tuần + cập nhật Risk Register và biên bản họp | Thấp |
-| **1.2.1** | Khảo sát nhu cầu lập kế hoạch học tập của sinh viên và tổng quan nghiên cứu *(công việc ẩn dữ liệu)* | `#4` | Phạm Trường An (`BA`) | 8 | 12 | 16 | 12.00 | 1.33 | Thiết kế form khảo sát (15 câu), thu thập, làm sạch & phân tích 50–100 phản hồi + đọc 5 tài liệu liên quan | Thấp |
-| **1.2.2** | Phân tích yêu cầu chức năng và phi chức năng | `#5` | Phạm Trường An (`BA`) | 6 | 8 | 12 | 8.33 | 1.00 | Tổng hợp từ kết quả khảo sát thành ~15–20 User Stories / Functional & Non-functional Req | Thấp |
-| **1.2.3** | Xây dựng tài liệu đặc tả yêu cầu phần mềm (SRS) | `#6` | Phạm Trường An (`BA`) | 10 | 14 | 20 | 14.33 | 1.67 | Vẽ Use Case, Activity/Sequence Diagram (5–6 luồng chính) + đặc tả chi tiết SRS | Trung bình |
-| **1.3.1** | Thiết kế kiến trúc tổng thể hệ thống và thiết kế giao diện (UI/UX) | `#7` | Cao Thanh Tùng (`FE`) | 12 | 16 | 22 | 16.33 | 1.67 | Sơ đồ kiến trúc 4 lớp + Wireframe/Figma cho 6–8 màn hình chính (Dashboard, Lịch học, Chat AI...) | Trung bình |
-| **1.3.2** | Thiết kế cơ sở dữ liệu (người dùng, môn học, lịch học, tiến độ) | `#8` | Nguyễn Hữu Quyết (`BE`) | 8 | 10 | 14 | 10.33 | 1.00 | Thiết kế ERD (~6–8 bảng), chuẩn hóa dữ liệu và viết script SQL/Schema khởi tạo | Thấp |
-| **1.3.3** | Thiết kế luồng gợi ý và thuật toán/prompt AI cá nhân hóa lộ trình | `#9` | Nguyễn Hữu Quyết (`BE`) | 10 | 14 | 24 | 15.00 | 2.33 | Thiết kế cấu trúc JSON input/output, bộ Prompt Engineering và luật ràng buộc chống trùng lịch | **Cao** |
-| **1.4.1** | Xây dựng Backend API và quản lý dữ liệu học tập | `#10` | Nguyễn Hữu Quyết (`BE`) | 16 | 22 | 30 | 22.33 | 2.33 | Cài đặt Auth + ~12–15 RESTful API CRUD (môn học, lịch rảnh, mục tiêu, tiến độ) + Swagger | **Cao** |
-| **1.4.2** | Xây dựng mô-đun AI tạo và điều chỉnh kế hoạch học tập cá nhân hóa *(tích hợp ẩn)* | `#11` | Nguyễn Hữu Quyết (`BE`) | 14 | 20 | 32 | 21.00 | 3.00 | Tích hợp LLM API, parser JSON, xử lý sinh lịch tuần/ngày, logic tái lập lịch và tích hợp vào Backend DB | **Cao** |
-| **1.4.3** | Xây dựng Frontend Web/App và tích hợp giao diện với API *(tích hợp ẩn)* | `#12` | Cao Thanh Tùng (`FE`) | 18 | 24 | 36 | 25.00 | 3.00 | Hiện thực 6–8 màn hình, Calendar/Kanban view, biểu đồ tiến độ và tích hợp đồng bộ Backend/AI API | **Cao** |
-| **1.5.1** | Lập kế hoạch kiểm thử và xây dựng bộ Test Case *(công việc ẩn QA)* | `#13` | Trịnh Thị Thanh Thư (`QA`) | 6 | 8 | 12 | 8.33 | 1.00 | Test Plan + ~30–40 Test Cases (Unit, API Integration, UI, AI Output validation) | Thấp |
-| **1.5.2** | Kiểm thử chức năng, tích hợp API và chất lượng gợi ý AI *(bug fixing ẩn)* | `#14` | Trịnh Thị Thanh Thư (`QA`) | 10 | 14 | 22 | 14.67 | 2.00 | Thực thi 30–40 Test Cases, kiểm tra độ hợp lý của lịch AI sinh ra, ghi Bug Log, phối hợp sửa lỗi & re-test | Trung bình |
-| **1.5.3** | Đánh giá thử nghiệm với nhóm sinh viên mẫu (UAT) và sửa lỗi *(công việc ẩn)* | `#15` | Trịnh Thị Thanh Thư (`QA`) | 8 | 12 | 20 | 12.67 | 2.00 | Mời 10–15 sinh viên dùng thử, tổng hợp phản hồi UAT, phối hợp BE/FE tinh chỉnh prompt & fix bug | Trung bình |
-| **1.6.1** | Đóng gói môi trường, dữ liệu mẫu và chuẩn bị kịch bản Demo | `#16` | Nguyễn Hữu Quyết (`BE`) & Cao Thanh Tùng (`FE`) | 6 | 10 | 14 | 10.00 | 1.33 | Tạo seed data thực tế, viết `README.md` hướng dẫn chạy và kịch bản Demo 10 phút *(5h BE + 5h FE)* | Thấp |
-| **1.6.2** | Viết báo cáo tổng kết đề tài NCKH và hướng dẫn sử dụng *(công việc ẩn)* | `#17` | Nguyễn Văn Đa (`CR`) | 12 | 16 | 22 | 16.33 | 1.67 | Tổng hợp báo cáo NCKH (~35–45 trang theo chuẩn khoa) và tài liệu hướng dẫn sử dụng | Trung bình |
-| **1.6.3** | Chuẩn bị slide thuyết trình và nghiệm thu dự án *(công việc ẩn)* | `#18` | Phạm Trường An (`BA`) & Nguyễn Văn Đa (`CR`) | 6 | 8 | 12 | 8.33 | 1.00 | Thiết kế 15–20 slide bảo vệ, rà soát hồ sơ GitHub và chạy thử nghiệm thu nội bộ *(4.17h BA + 4.17h CR)* | Thấp |
+| Mã WBS | Tên gói công việc | Issue # | Người phụ trách (`R`) | O | M | P | E (giờ) | $\sigma$ | $V_i$ | Cơ sở ước lượng (Basis of Estimates) | Cảnh báo rủi ro |
+| :--- | :--- | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :---: |
+| **1.1.1** | Lập Project Charter và Tuyên bố phạm vi | `#1` | Phạm Trường An (`BA`) | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | 2 tài liệu đặc tả (~8–10 trang) + 2 buổi họp thống nhất phạm vi với PM & nhóm | Thấp |
+| **1.1.2** | Lập kế hoạch tiến độ (WBS, Gantt), chi phí và nhân lực | `#2` | Nguyễn Văn Đa (`CR`) | 8 | 10 | 14 | 10.33 | 1.00 | 1.00 | Phân rã 18 gói WBS, dựng sơ đồ Gantt, lập RACI và bảng dự toán sơ bộ | Thấp |
+| **1.1.3** | Giám sát tiến độ, họp nhóm và quản lý rủi ro *(công việc ẩn)* | `#3` | Nguyễn Văn Đa (`CR`) | 10 | 14 | 18 | 14.00 | 1.33 | 1.78 | Họp định kỳ ~1.5h/tuần × 8 tuần + cập nhật Risk Register và biên bản họp | Thấp |
+| **1.2.1** | Khảo sát nhu cầu lập kế hoạch học tập của sinh viên và tổng quan nghiên cứu *(công việc ẩn dữ liệu)* | `#4` | Phạm Trường An (`BA`) | 8 | 12 | 16 | 12.00 | 1.33 | 1.78 | Thiết kế form khảo sát (15 câu), thu thập, làm sạch & phân tích 50–100 phản hồi + đọc 5 tài liệu liên quan | Thấp |
+| **1.2.2** | Phân tích yêu cầu chức năng và phi chức năng | `#5` | Phạm Trường An (`BA`) | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Tổng hợp từ kết quả khảo sát thành ~15–20 User Stories / Functional & Non-functional Req | Thấp |
+| **1.2.3** | Xây dựng tài liệu đặc tả yêu cầu phần mềm (SRS) | `#6` | Phạm Trường An (`BA`) | 10 | 14 | 20 | 14.33 | 1.67 | 2.78 | Vẽ Use Case, Activity/Sequence Diagram (5–6 luồng chính) + đặc tả chi tiết SRS | Trung bình |
+| **1.3.1** | Thiết kế kiến trúc tổng thể hệ thống và thiết kế giao diện (UI/UX) | `#7` | Cao Thanh Tùng (`FE`) | 12 | 16 | 22 | 16.33 | 1.67 | 2.78 | Sơ đồ kiến trúc 4 lớp + Wireframe/Figma cho 6–8 màn hình chính (Dashboard, Lịch học, Chat AI...) | Trung bình |
+| **1.3.2** | Thiết kế cơ sở dữ liệu (người dùng, môn học, lịch học, tiến độ) | `#8` | Nguyễn Hữu Quyết (`BE`) | 8 | 10 | 14 | 10.33 | 1.00 | 1.00 | Thiết kế ERD (~6–8 bảng), chuẩn hóa dữ liệu và viết script SQL/Schema khởi tạo | Thấp |
+| **1.3.3** | Thiết kế luồng gợi ý và thuật toán/prompt AI cá nhân hóa lộ trình | `#9` | Nguyễn Hữu Quyết (`BE`) | 10 | 14 | 24 | 15.00 | 2.33 | 5.44 | Thiết kế cấu trúc JSON input/output, bộ Prompt Engineering và luật ràng buộc chống trùng lịch | **Cao** |
+| **1.4.1** | Xây dựng Backend API và quản lý dữ liệu học tập | `#10` | Nguyễn Hữu Quyết (`BE`) | 16 | 22 | 30 | 22.33 | 2.33 | 5.44 | Cài đặt Auth + ~12–15 RESTful API CRUD (môn học, lịch rảnh, mục tiêu, tiến độ) + Swagger | **Cao** |
+| **1.4.2** | Xây dựng mô-đun AI tạo và điều chỉnh kế hoạch học tập cá nhân hóa *(tích hợp ẩn)* | `#11` | Nguyễn Hữu Quyết (`BE`) | 14 | 20 | 32 | 21.00 | 3.00 | 9.00 | Tích hợp LLM API, parser JSON, xử lý sinh lịch tuần/ngày, logic tái lập lịch và tích hợp vào Backend DB | **Cao** |
+| **1.4.3** | Xây dựng Frontend Web/App và tích hợp giao diện với API *(tích hợp ẩn)* | `#12` | Cao Thanh Tùng (`FE`) | 18 | 24 | 36 | 25.00 | 3.00 | 9.00 | Hiện thực 6–8 màn hình, Calendar/Kanban view, biểu đồ tiến độ và tích hợp đồng bộ Backend/AI API | **Cao** |
+| **1.5.1** | Lập kế hoạch kiểm thử và xây dựng bộ Test Case *(công việc ẩn QA)* | `#13` | Trịnh Thị Thanh Thư (`QA`) | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Test Plan + ~30–40 Test Cases (Unit, API Integration, UI, AI Output validation) | Thấp |
+| **1.5.2** | Kiểm thử chức năng, tích hợp API và chất lượng gợi ý AI *(bug fixing ẩn)* | `#14` | Trịnh Thị Thanh Thư (`QA`) | 10 | 14 | 22 | 14.67 | 2.00 | 4.00 | Thực thi 30–40 Test Cases, kiểm tra độ hợp lý của lịch AI sinh ra, ghi Bug Log, phối hợp sửa lỗi & re-test | Trung bình |
+| **1.5.3** | Đánh giá thử nghiệm với nhóm sinh viên mẫu (UAT) và sửa lỗi *(công việc ẩn)* | `#15` | Trịnh Thị Thanh Thư (`QA`) | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | Mời 10–15 sinh viên dùng thử, tổng hợp phản hồi UAT, phối hợp BE/FE tinh chỉnh prompt & fix bug | Trung bình |
+| **1.6.1** | Đóng gói môi trường, dữ liệu mẫu và chuẩn bị kịch bản Demo | `#16` | Nguyễn Hữu Quyết (`BE`) & Cao Thanh Tùng (`FE`) | 6 | 10 | 14 | 10.00 | 1.33 | 1.78 | Tạo seed data thực tế, viết `README.md` hướng dẫn chạy và kịch bản Demo 10 phút *(5h BE + 5h FE)* | Thấp |
+| **1.6.2** | Viết báo cáo tổng kết đề tài NCKH và hướng dẫn sử dụng *(công việc ẩn)* | `#17` | Nguyễn Văn Đa (`CR`) | 12 | 16 | 22 | 16.33 | 1.67 | 2.78 | Tổng hợp báo cáo NCKH (~35–45 trang theo chuẩn khoa) và tài liệu hướng dẫn sử dụng | Trung bình |
+| **1.6.3** | Chuẩn bị slide thuyết trình và nghiệm thu dự án *(công việc ẩn)* | `#18` | Phạm Trường An (`BA`) & Nguyễn Văn Đa (`CR`) | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thiết kế 15–20 slide bảo vệ, rà soát hồ sơ GitHub và chạy thử nghiệm thu nội bộ *(4.17h BA + 4.17h CR)* | Thấp |
 
 ---
 
@@ -85,6 +87,28 @@ Mỗi gói công việc ở **WBS Cấp 3** (khớp 1-1 với `#Issue` trên Git
 | Trịnh Thị Thanh Thư | Kiểm thử (`QA`) | `1.5.1`, `1.5.2`, `1.5.3` | **35.67** |
 | Nguyễn Văn Đa | Chi phí & Rủi ro (`CR`) | `1.1.2`, `1.1.3`, `1.6.2`, 50% `1.6.3` | **44.83** |
 | **Tổng cộng** | | **18 gói WBS Cấp 3** | **247.67** |
+
+### 4.3. Thống Kê Độ Bất Định, Khoảng Tin Cậy & Cảnh Báo Gói Sigma Cao
+
+- **Tổng phương sai toàn dự án:** $\sum V_i = 56.56$
+- **Độ lệch chuẩn tổng toàn dự án:** $\sigma_{\text{tổng}} = \sqrt{\sum V_i} = \sqrt{56.56} = \mathbf{7.52}$ **giờ**
+
+#### Bảng khoảng tin cậy (Confidence Interval) cho tổng nỗ lực cơ sở ($E_{\text{tổng}} = 247.67$ giờ)
+
+| Mức độ tin cậy | Z-score | Công thức | Khoảng ước lượng (giờ) | Ý nghĩa quản trị |
+| :---: | :---: | :--- | :---: | :--- |
+| **68.27%** | $\pm 1\sigma_{\text{tổng}}$ | $247.67 \pm 7.52$ | **240.15 – 255.19** | Khoảng dao động kỳ vọng trong điều kiện bình thường |
+| **95.45%** | $\pm 2\sigma_{\text{tổng}}$ | $247.67 \pm 15.04$ | **232.63 – 262.71** | Mức an toàn cao; nằm gọn trong quỹ dự phòng 15% (`284.82h`) |
+| **99.73%** | $\pm 3\sigma_{\text{tổng}}$ | $247.67 \pm 22.56$ | **225.11 – 270.23** | Ngưỡng cận trên gần như tuyệt đối khi nhiều rủi ro xảy ra đồng thời |
+
+#### Bảng cảnh báo các gói công việc có độ lệch chuẩn cao ($\sigma > 2.2$ giờ)
+
+| Mã WBS | Issue # | Tên gói công việc | $\sigma$ (giờ) | $V_i$ | Nguyên nhân bất định chính | Biện pháp kiểm soát & dự phòng |
+| :---: | :-: | :--- | :-: | :-: | :--- | :--- |
+| **1.3.3** | `#9` | Thiết kế luồng gợi ý và thuật toán/prompt AI cá nhân hóa lộ trình | **2.33** | 5.44 | Prompt AI dễ sinh JSON sai định dạng hoặc xếp trùng lịch | Chuẩn hóa JSON Schema, viết bộ rule hậu kiểm (post-validation) |
+| **1.4.1** | `#10` | Xây dựng Backend API và quản lý dữ liệu học tập | **2.33** | 5.44 | Số lượng endpoint CRUD nhiều (~12–15 API) và xử lý Auth | Chia nhỏ milestone theo tuần, ưu tiên API lõi trước |
+| **1.4.2** | `#11` | Xây dựng mô-đun AI tạo và điều chỉnh kế hoạch học tập cá nhân hóa | **3.00** | 9.00 | Phụ thuộc giới hạn RPM/rate-limit của LLM API và logic tái lập lịch | Dùng cơ chế retry/fallback, mock response khi dev để không nghẽn |
+| **1.4.3** | `#12` | Xây dựng Frontend Web/App và tích hợp giao diện với API | **3.00** | 9.00 | Giao diện Calendar/Kanban phức tạp và dễ phát sinh lỗi khi ghép API | Chốt contract API sớm với BE, ghép từng màn hình theo tiến độ |
 
 ---
 
