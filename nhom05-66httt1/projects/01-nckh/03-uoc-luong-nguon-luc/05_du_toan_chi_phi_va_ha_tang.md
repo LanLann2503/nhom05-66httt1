@@ -12,10 +12,10 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
 
 | STT | Thành phần hạ tầng | Thông số / Cấu hình dự kiến | Mục đích sử dụng | Đơn vị đo | Khối lượng | Chi phí dự kiến |
 | :-: | :--- | :--- | :--- | :---: | :---: | ---: |
-| 1 | **Máy tính cá nhân (6 thành viên)** | CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD 256 GB+ | Lập trình Frontend/Backend, chạy local server, kiểm thử, soạn báo cáo | Máy | 6 máy | 0 VNĐ *(tài sản sẵn có)* |
-| 2 | **Frontend Hosting (Vercel / Netlify)** | Gói Hobby/Free (100 GB bandwidth/tháng, HTTPS tự động) | Triển khai giao diện web ứng dụng | Tháng | 3 tháng | 0 VNĐ |
-| 3 | **Backend & AI Service Hosting (Render / Railway)** | 512 MB – 1 GB RAM, 0.5–1 vCPU (Free tier / Student pack) | Chạy API server, xử lý logic lập lịch & gọi LLM API | Tháng | 3 tháng | 0 – 150.000 VNĐ |
-| 4 | **Database Hosting (Supabase / MongoDB Atlas / Neon)** | PostgreSQL/NoSQL Free Tier (500 MB – 1 GB storage) | Lưu trữ hồ sơ sinh viên, môn học, lịch học, tiến độ | Tháng | 3 tháng | 0 VNĐ |
+| 1 | **Máy tính cá nhân (6 thành viên)** | CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD 256 GB+, GPU tích hợp *(không yêu cầu GPU rời/VRAM cao do gọi LLM qua API)* | Lập trình Frontend/Backend, chạy local server, kiểm thử, soạn báo cáo | Máy | 6 máy | 0 VNĐ *(tài sản sẵn có)* |
+| 2 | **Frontend Hosting (Vercel / Netlify)** | Gói Hobby/Free *(giới hạn: 100 GB bandwidth/tháng, 100 lần deploy/ngày, HTTPS tự động)* | Triển khai giao diện web ứng dụng | Tháng | 3 tháng | 0 VNĐ |
+| 3 | **Backend & AI Service Hosting (Render / Railway)** | 512 MB – 1 GB RAM, 0.5–1 vCPU *(giới hạn Free Tier: 750 giờ/tháng, ngủ đông sau 15 phút không có request)* | Chạy API server, xử lý logic lập lịch & gọi LLM API | Tháng | 3 tháng | 0 – 150.000 VNĐ |
+| 4 | **Database Hosting (Supabase / MongoDB Atlas / Neon)** | PostgreSQL/NoSQL Free Tier *(giới hạn: 500 MB storage, 2 GB bandwidth/tháng, tối đa 2 project active)* | Lưu trữ hồ sơ sinh viên, môn học, lịch học, tiến độ | Tháng | 3 tháng | 0 VNĐ |
 
 ---
 
@@ -33,9 +33,9 @@ Do ứng dụng được xây dựng dưới dạng **Web App (MVP)** tích hợ
 ### 2.2. APIs bên thứ ba & Dữ liệu NCKH
 | STT | Thành phần | Quy mô / Định mức ước lượng | Nguồn cung cấp | Chi phí dự kiến |
 | :-: | :--- | :--- | :--- | ---: |
-| 1 | **LLM API (Gemini API / OpenAI API)** | ~2.000.000 – 5.000.000 tokens (phục vụ phát triển, kiểm thử prompt, và chạy thử nghiệm 30–50 sinh viên) | Google AI Studio (Free tier) hoặc OpenAI API trả phí theo token | 0 – 250.000 VNĐ |
-| 2 | **Bộ dữ liệu kịch bản học tập mẫu (Synthetic + Khảo sát)** | 50–100 bộ dữ liệu môn học, thời khóa biểu, deadline mẫu để kiểm thử thuật toán lập lịch | Tự tổng hợp từ chương trình đào tạo 66HTTT1 & khảo sát sinh viên (Google Forms) | 0 VNĐ |
-| 3 | **Dữ liệu đánh giá thực nghiệm (User Testing)** | 30–50 phiếu khảo sát mức độ hài lòng & độ chính xác lịch học | Thu thập qua Google Forms (có cam kết ẩn danh dữ liệu sinh viên) | 0 VNĐ |
+| 1 | **LLM API (Gemini API / OpenAI API)** | ~2.000.000 – 5.000.000 tokens; **hạn mức Free Tier (Gemini):** tối đa 15 RPM (request/phút), 1.000.000 TPM (token/phút), 1.500 RPD/ngày | Google AI Studio (Free tier) hoặc OpenAI API trả phí theo token | 0 – 250.000 VNĐ |
+| 2 | **Bộ dữ liệu kịch bản học tập mẫu (Synthetic + Khảo sát)** | 50–100 bộ dữ liệu môn học, thời khóa biểu, deadline mẫu; **dung lượng ước tính:** `< 10 MB` (JSON/CSV) | Tự tổng hợp từ chương trình đào tạo 66HTTT1 & khảo sát sinh viên (**giấy phép:** sử dụng nội bộ NCKH, có sự đồng ý của người tham gia) | 0 VNĐ |
+| 3 | **Dữ liệu đánh giá thực nghiệm (User Testing)** | 30–50 phiếu khảo sát mức độ hài lòng & độ chính xác lịch học; **dung lượng ước tính:** `< 20 MB` | Thu thập qua Google Forms (**giấy phép & pháp lý:** ẩn danh hoàn toàn, không thu thập dữ liệu nhạy cảm) | 0 VNĐ |
 
 ---
 
