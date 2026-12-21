@@ -21,7 +21,7 @@
 | 2 | `02_mang_cong_viec_va_duong_gang_cpm.md` | `[x]` Đã có | Hoàn thành bảng CPM, Mermaid PDM & Z-score (`c7a152a`) |
 | 3 | `03_bieu_do_gantt_va_toi_uu_tien_do.md` | `[x]` Đã có | Hoàn thành giả lập trễ 7d, nén tiến độ & Mermaid Gantt (`d76a6ff`) |
 | 4 | `04_checklist_kiem_tra_lich_bieu.md` | `[x]` Đã có | Tệp tự kiểm tra 15 tiêu chí `S01–S15` & nhật ký đối chiếu |
-| 5 | `images/roadmap_baseline.png` | `[x]` Đã có | Ảnh minh chứng 6 dòng đầu của Roadmap View; `18/18` ngày và 11 nhãn `critical-path` đã được đối chiếu trên GitHub |
+| 5 | `images/roadmap_baseline.png` | `[x]` Đã có | Ảnh minh chứng 16 dòng đầu của Roadmap View; `18/18` ngày và 11 nhãn `critical-path` đã được đối chiếu trên GitHub |
 
 ---
 
@@ -43,7 +43,7 @@
 | **S10** | Biểu đồ Mermaid Gantt khớp 100% ngày bắt đầu, thời lượng và đánh dấu `crit` đúng với bảng CPM. | `[x]` | `03_` (Mục 3.1 & 3.2) có đủ `18` thanh Gantt (`w111`–`w163`), `Start Date`/`Target Date` khớp `02-github-projects/`, và gắn `:crit` cho đúng `11` gói Đường găng (`TF = 0`). |
 | **S11** | Phương án nén tiến độ (Fast Tracking & Crashing) tác động đúng gói găng; có phân tích rework, tải nguồn lực và CP mới. | `[x]` | `03_` (Mục 2.1–2.3) giả lập trễ `7` ngày ở gói găng `1.4.3` ($\sigma_E = 3.00\text{h}$ lớn nhất trên CP), kết hợp **Fast Tracking** (`1.4.3` & `1.5.2`: `-4` ngày) + **Crashing** (`BE` `+4h`, `BA` `+3h`, `PM` `+3h` ở `1.4.3` & `1.6.1`: `-3` ngày), phân tích rủi ro rework, kiểm tra ngược Utilization (`42.83% – 56.84%`, không ai `> 100%`) và xác nhận không phát sinh CP mới vượt `112` ngày. |
 | **S12** | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp các mốc Milestone. | `[x]` | Toàn bộ `18` gói nằm trong khung `2026-12-07` → `2027-03-28` (`112` ngày), khớp 6 mốc `M1.1` (`2026-12-20`), `M1.2` (`2027-01-24`), `M1.3` (`2027-02-07`), `M1.4` (`2027-03-14`), `M1.5` (`2027-03-28`), `M1.6` (`2027-03-28`) tại `03_` (Mục 3.2). |
-| **S13** | 100% Issues trên GitHub Projects khớp `Start/Target Date` với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[x]` | Đã đối chiếu `18/18` ngày trên GitHub; nhãn đỏ `critical-path` (`#B60205`) đã gắn đúng `11` Issues đường găng (`#1,#4,#5,#6,#7,#10,#12,#14,#15,#16,#18`). Ảnh `images/roadmap_baseline.png` minh họa 6 dòng đầu của Roadmap View. |
+| **S13** | 100% Issues trên GitHub Projects khớp `Start/Target Date` với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[x]` | Đã đối chiếu `18/18` ngày trên GitHub; nhãn đỏ `critical-path` (`#B60205`) đã gắn đúng `11` Issues đường găng (`#1,#4,#5,#6,#7,#10,#12,#14,#15,#16,#18`). Ảnh `images/roadmap_baseline.png` minh họa 16 dòng đầu của Roadmap View. |
 | **S14** | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất `01` commit mang mã `[task04]`. | `[x]` | Đủ `6/6` thành viên có commit `[task04]`; Nguyễn Văn Đa (`vanda66httt1`) được ghi nhận bằng commit bổ sung minh chứng Roadmap trong nhánh hiện tại. |
 | **S15** | Không commit lên `main`, không sửa tệp gốc của kho lưu trữ, không đẩy tệp rác (`~$*`, `zip`, `build`). | `[x]` | Kiểm tra `origin/main` chỉ có commit gốc `c295a41`; `git diff origin/main -- README.md .gitignore _template_nhom` không có thay đổi; `git ls-files` không chứa tệp tạm/nén/thư viện rác. |
 
@@ -68,7 +68,7 @@
 | 3 | Nguyễn Hữu Quyết (`BE`) | `QuyetNguyenHuu` | `[x]` | `docs(nhom05-66httt1): [task04] hoan thien mang cong viec PDM, duong gang CPM va Z-score` | `c7a152a` |
 | 4 | Cao Thanh Tùng (`FE`) | `tung23062006-debug` | `[x]` | `docs(nhom05-66httt1): [task04] hoan thanh quy doi duration va mang phu thuoc PDM` | `efb1468` |
 | 5 | Trịnh Thị Thanh Thư (`QA`) | `TrinhThiThanhThu1508` | `[x]` | `docs (nhom05-66httt1): [task04] 03_bieu_do_gantt_va_toi_uu_tien_do.md` | `d76a6ff` |
-| 6 | Nguyễn Văn Đa (`CR`) | `vanda66httt1` | `[x]` | `docs(nhom05-66httt1): [task04] bo sung minh chung Roadmap va ghi nhan dong gop ca nhan` | *Commit `[task04]` trong nhánh hiện tại* |
+| 6 | Nguyễn Văn Đa (`CR`) | `vanda66httt1` | `[x]` | `docs(nhom05-66httt1): [task04] bo sung minh chung Roadmap va ghi nhan dong gop ca nhan` | `4443ec9` |
 
 ---
 
