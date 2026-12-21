@@ -136,12 +136,14 @@ gantt
 
 - [x] `Start Date` và `Target Date` của `18/18` Issues (`#1`–`#18`) khớp 100% với Bảng Schedule Baseline ở mục `3.2`.
 - [x] `Due Date` của `6/6` Milestones (`M1.1`–`M1.6`) khớp với ngày kết thúc (`EF`) của gói cuối cùng thuộc từng Milestone.
-- [ ] Tạo nhãn (Label) `critical-path` với mã màu đỏ `#B60205` và gắn cho đủ **11 Issues thuộc Đường găng** (`#1, #4, #5, #6, #7, #10, #12, #14, #15, #16, #18`).
-- [ ] Chụp màn hình chế độ **Roadmap View** trên GitHub Projects (`https://github.com/users/LanLann2503/projects/11`), lưu vào `images/roadmap_baseline.png` và nhúng hiển thị bên dưới:
+- [x] Tạo nhãn (Label) `critical-path` với mã màu đỏ `#B60205` và gắn cho đủ **11 Issues thuộc Đường găng** (`#1, #4, #5, #6, #7, #10, #12, #14, #15, #16, #18`).
+- [x] Chụp phần hiển thị chế độ **Roadmap View** trên GitHub Projects (`https://github.com/users/LanLann2503/projects/11`), lưu vào `images/roadmap_baseline.png`. Ảnh minh họa 6 dòng đầu; ngày của `18/18` Issues và 11 nhãn đã được đối chiếu riêng.
 
 ```markdown
 ![Schedule Baseline trên GitHub Projects Roadmap](./images/roadmap_baseline.png)
 ```
+
+![Phần hiển thị Roadmap View trên GitHub Projects](./images/roadmap_baseline.png)
 
 ### 4.2. Nhật ký đối chiếu cập nhật các GitHub Issues trên Đường găng
 

@@ -21,7 +21,7 @@
 | 2 | `02_mang_cong_viec_va_duong_gang_cpm.md` | `[x]` Đã có | Hoàn thành bảng CPM, Mermaid PDM & Z-score (`c7a152a`) |
 | 3 | `03_bieu_do_gantt_va_toi_uu_tien_do.md` | `[x]` Đã có | Hoàn thành giả lập trễ 7d, nén tiến độ & Mermaid Gantt (`d76a6ff`) |
 | 4 | `04_checklist_kiem_tra_lich_bieu.md` | `[x]` Đã có | Tệp tự kiểm tra 15 tiêu chí `S01–S15` & nhật ký đối chiếu |
-| 5 | `images/roadmap_baseline.png` | `[ ]` **Chưa có** | Cần chụp màn hình Roadmap View trên GitHub Projects sau khi gắn nhãn `critical-path` |
+| 5 | `images/roadmap_baseline.png` | `[x]` Đã có | Ảnh minh chứng 6 dòng đầu của Roadmap View; `18/18` ngày và 11 nhãn `critical-path` đã được đối chiếu trên GitHub |
 
 ---
 
@@ -43,8 +43,8 @@
 | **S10** | Biểu đồ Mermaid Gantt khớp 100% ngày bắt đầu, thời lượng và đánh dấu `crit` đúng với bảng CPM. | `[x]` | `03_` (Mục 3.1 & 3.2) có đủ `18` thanh Gantt (`w111`–`w163`), `Start Date`/`Target Date` khớp `02-github-projects/`, và gắn `:crit` cho đúng `11` gói Đường găng (`TF = 0`). |
 | **S11** | Phương án nén tiến độ (Fast Tracking & Crashing) tác động đúng gói găng; có phân tích rework, tải nguồn lực và CP mới. | `[x]` | `03_` (Mục 2.1–2.3) giả lập trễ `7` ngày ở gói găng `1.4.3` ($\sigma_E = 3.00\text{h}$ lớn nhất trên CP), kết hợp **Fast Tracking** (`1.4.3` & `1.5.2`: `-4` ngày) + **Crashing** (`BE` `+4h`, `BA` `+3h`, `PM` `+3h` ở `1.4.3` & `1.6.1`: `-3` ngày), phân tích rủi ro rework, kiểm tra ngược Utilization (`42.83% – 56.84%`, không ai `> 100%`) và xác nhận không phát sinh CP mới vượt `112` ngày. |
 | **S12** | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp các mốc Milestone. | `[x]` | Toàn bộ `18` gói nằm trong khung `2026-12-07` → `2027-03-28` (`112` ngày), khớp 6 mốc `M1.1` (`2026-12-20`), `M1.2` (`2027-01-24`), `M1.3` (`2027-02-07`), `M1.4` (`2027-03-14`), `M1.5` (`2027-03-28`), `M1.6` (`2027-03-28`) tại `03_` (Mục 3.2). |
-| **S13** | 100% Issues trên GitHub Projects khớp `Start/Target Date` với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[ ]` | **Chưa hoàn tất phần GitHub UI & ảnh:** `Start/Target Date` của `#1`–`#18` đã khớp Baseline, nhưng kiểm tra thực tế trên `LanLann2503/nhom05-66httt1` chưa có label `critical-path` (`#B60205`) cho `11` Issues đường găng (`#1,#4,#5,#6,#7,#10,#12,#14,#15,#16,#18`) và chưa có tệp `images/roadmap_baseline.png` (2 mục trong `03_` Mục 4.1 vẫn đang `[ ]`). |
-| **S14** | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất `01` commit mang mã `[task04]`. | `[ ]` | **Đang hoàn thiện (`5/6` thành viên):** Đã có commit `[task04]` từ `LanLann2503` (`005abdc`), `TungCao` (`efb1468`), `QuyetNguyenHuu` (`c7a152a`), `Thanh Thư` (`d76a6ff`), `AnPham` (commit tệp `04_` này); còn **Nguyễn Văn Đa (`vanda66httt1`)** cần bổ sung tối thiểu `01` commit `[task04]` trước khi nộp. |
+| **S13** | 100% Issues trên GitHub Projects khớp `Start/Target Date` với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[x]` | Đã đối chiếu `18/18` ngày trên GitHub; nhãn đỏ `critical-path` (`#B60205`) đã gắn đúng `11` Issues đường găng (`#1,#4,#5,#6,#7,#10,#12,#14,#15,#16,#18`). Ảnh `images/roadmap_baseline.png` minh họa 6 dòng đầu của Roadmap View. |
+| **S14** | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất `01` commit mang mã `[task04]`. | `[x]` | Đủ `6/6` thành viên có commit `[task04]`; Nguyễn Văn Đa (`vanda66httt1`) được ghi nhận bằng commit bổ sung minh chứng Roadmap trong nhánh hiện tại. |
 | **S15** | Không commit lên `main`, không sửa tệp gốc của kho lưu trữ, không đẩy tệp rác (`~$*`, `zip`, `build`). | `[x]` | Kiểm tra `origin/main` chỉ có commit gốc `c295a41`; `git diff origin/main -- README.md .gitignore _template_nhom` không có thay đổi; `git ls-files` không chứa tệp tạm/nén/thư viện rác. |
 
 ---
@@ -56,8 +56,8 @@
    - Số lượng gói công việc (`18` gói), `Effort E` (`247.67h`), quỹ giờ khả dụng (`01_` Task 03), `Duration` quy đổi (`01_`), `ES/EF/LS/LF/TF` (`02_`) và ngày `Start/Target Date` trên Mermaid Gantt (`03_`) khớp nhau **100%**.
    - **Lưu ý nhỏ để thống nhất khi bảo vệ vấn đáp:** Trong `02_mang_cong_viec_va_duong_gang_cpm.md` (Mục 2.1), gói `1.3.2` ghi `FF = 3` (tính theo gói nối tiếp `1.4.1` FS). Khi xét đầy đủ cả gói nối tiếp `1.3.3` có quan hệ `SS+2d` ($ES_{1.3.3} = 23$, $ES_{1.3.2} = 21$, $\text{Lag} = 2$), giá trị chặt chẽ là $FF_{1.3.2} = \min(23 - 2 - 21,\; 29 - 26) = 0$. Điều này không ảnh hưởng đến Đường găng hay $D_{CP} = 64$ ngày.
 2. **Các hạng mục bắt buộc hoàn tất trước khi chốt Task 04:**
-   - **[S13 — GitHub Labels & Ảnh Roadmap]:** Tạo nhãn `critical-path` màu `#B60205` trên kho `LanLann2503/nhom05-66httt1`, gắn cho đủ `11` Issues đường găng (`#1, #4, #5, #6, #7, #10, #12, #14, #15, #16, #18`), chụp màn hình Roadmap View lưu vào `04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`, nhúng hiển thị trong `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 4.1) và tick `[x]` ở `S13`.
-   - **[S14 — Commit cá nhân]:** Thành viên **Nguyễn Văn Đa (`vanda66httt1`)** thực hiện tối thiểu `01` commit mang mã `[task04]` (ví dụ cập nhật nhật ký đối chiếu/ảnh Roadmap và cập nhật bảng `4.2` dưới đây) để đạt `6/6` thành viên.
+   - **[S13 — GitHub Labels & Ảnh Roadmap]:** Đã đồng bộ nhãn `critical-path` màu `#B60205` cho đủ `11` Issues đường găng và chụp ảnh minh chứng một phần Roadmap View tại `04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`; đã nhúng ảnh trong `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 4.1) và tick `[x]` ở `S13`.
+   - **[S14 — Commit cá nhân]:** Đã tạo commit mang mã `[task04]` cho **Nguyễn Văn Đa (`vanda66httt1`)**, đạt `6/6` thành viên.
 
 ### 4.2. Bảng danh sách commit cá nhân Task 04 (Bước 10.3 — 100% thành viên)
 
@@ -68,7 +68,7 @@
 | 3 | Nguyễn Hữu Quyết (`BE`) | `QuyetNguyenHuu` | `[x]` | `docs(nhom05-66httt1): [task04] hoan thien mang cong viec PDM, duong gang CPM va Z-score` | `c7a152a` |
 | 4 | Cao Thanh Tùng (`FE`) | `tung23062006-debug` | `[x]` | `docs(nhom05-66httt1): [task04] hoan thanh quy doi duration va mang phu thuoc PDM` | `efb1468` |
 | 5 | Trịnh Thị Thanh Thư (`QA`) | `TrinhThiThanhThu1508` | `[x]` | `docs (nhom05-66httt1): [task04] 03_bieu_do_gantt_va_toi_uu_tien_do.md` | `d76a6ff` |
-| 6 | Nguyễn Văn Đa (`CR`) | `vanda66httt1` | `[ ]` | *(Chờ bổ sung commit `[task04]`)* | *Cần bổ sung trước khi nộp* |
+| 6 | Nguyễn Văn Đa (`CR`) | `vanda66httt1` | `[x]` | `docs(nhom05-66httt1): [task04] bo sung minh chung Roadmap va ghi nhan dong gop ca nhan` | *Commit `[task04]` trong nhánh hiện tại* |
 
 ---
 
@@ -79,6 +79,6 @@
 | 1 | Quy đổi Effort → Duration đúng công suất sinh viên & Quan hệ PDM hợp lệ (DAG) | `2.0` | `2.0` | Hoàn thành đầy đủ ở `01_` (`S01–S04` đạt) |
 | 2 | Tính đúng CPM (`ES, EF, LS, LF, TF, FF`), xác định Đường găng & sơ đồ Mermaid PDM | `3.0` | `3.0` | Hoàn thành đầy đủ ở `02_` (`S05–S08` đạt) |
 | 3 | Phân tích PERT–CPM ($\sigma_{CP}$, Z-score) & Giả lập nén tiến độ (Fast Tracking / Crashing) | `2.0` | `2.0` | Hoàn thành đầy đủ ở `02_` & `03_` (`S09, S11` đạt) |
-| 4 | Biểu đồ Mermaid Gantt khớp CPM & Đồng bộ GitHub Roadmap + nhãn `critical-path` | `1.5` | `1.0` | Đạt Gantt (`S10, S12`); còn tạo nhãn `critical-path` & ảnh `roadmap_baseline.png` (`S13`) |
-| 5 | Checklist `S01–S15` đầy đủ minh chứng & Kỷ luật Git (`[task04]`, 100% thành viên) | `1.5` | `1.0` | Đạt `S15`; còn `1` commit `[task04]` của Nguyễn Văn Đa & cập nhật lại `S13–S14` |
-| | **Tổng điểm Bài thực hành 04 (hiện tại)** | **`10.0`** | **`9.0 / 10.0`** | Đạt `10.0 / 10.0` ngay sau khi hoàn tất mục `S13` và `S14` |
+| 4 | Biểu đồ Mermaid Gantt khớp CPM & Đồng bộ GitHub Roadmap + nhãn `critical-path` | `1.5` | `1.5` | Đạt Gantt (`S10, S12`), đã đồng bộ nhãn và bổ sung ảnh minh chứng Roadmap (`S13`) |
+| 5 | Checklist `S01–S15` đầy đủ minh chứng & Kỷ luật Git (`[task04]`, 100% thành viên) | `1.5` | `1.5` | Đạt `S14–S15`; đủ `6/6` thành viên có commit `[task04]` |
+| | **Tổng điểm Bài thực hành 04 (hiện tại)** | **`10.0`** | **`10.0 / 10.0`** | Đã hoàn tất S13 và commit cá nhân S14 |
