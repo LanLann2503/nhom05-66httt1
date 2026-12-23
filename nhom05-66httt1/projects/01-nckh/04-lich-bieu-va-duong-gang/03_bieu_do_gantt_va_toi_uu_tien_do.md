@@ -52,7 +52,50 @@ Gói kỹ thuật nằm trên Đường găng có độ lệch chuẩn lớn nh�
 
 ## 3. Bước 7 — Biểu Đồ Gantt (Mermaid) Và Schedule Baseline
 
-### 3.1. Biểu đồ Mermaid Gantt (Schedule Baseline)
+### 3.1. Biểu đồ Mermaid Gantt khớp 100% `ES` và Thời lượng `D` từ bảng CPM (`02_`)
+
+> **Quy ước đối chiếu 100% bảng CPM (`02_mang_cong_viec_va_duong_gang_cpm.md`):**
+> - Mốc khởi đầu **Ngày 0 = `2026-12-07`**, ngày bắt đầu từng gói = `2026-12-07 + ES`, thời lượng thanh Gantt = đúng giá trị `D` (ngày hiệu dụng) trong bảng CPM (tổng Đường găng `D_CP = 64 ngày`, `0`–`64`).
+> - Các gói có từ khóa `:crit` là toàn bộ **11 gói trên Đường găng (`TF = 0`)**: `1.1.1, 1.2.1, 1.2.2, 1.2.3, 1.3.1, 1.4.1, 1.4.3, 1.5.2, 1.5.3, 1.6.1, 1.6.3`.
+
+```mermaid
+gantt
+    title Schedule Baseline theo CPM (Ngay 0 = 2026-12-07 | D_CP = 64 ngay hieu dung)
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+
+    section M1.1 - Khoi tao va QLDA
+    1.1.1 Lap Project Charter & Scope (ES0, 4d)       :crit, c111, 2026-12-07, 4d
+    1.1.2 Lap ke hoach WBS Gantt & Chi phi (ES4, 6d)  :c112, 2026-12-11, 6d
+    1.1.3 Giam sat tien do, hop & rui ro (ES6, 8d)    :c113, 2026-12-13, 8d
+
+    section M1.2 - Khao sat va Phan tich
+    1.2.1 Khao sat nhu cau & Tong quan (ES4, 5d)      :crit, c121, 2026-12-11, 5d
+    1.2.2 Phan tich yeu cau chuc nang (ES9, 4d)       :crit, c122, 2026-12-16, 4d
+    1.2.3 Xay dung tai lieu SRS (ES13, 8d)            :crit, c123, 2026-12-20, 8d
+
+    section M1.3 - Thiet ke he thong va AI
+    1.3.1 Thiet ke kien truc & UI/UX (ES21, 8d)       :crit, c131, 2026-12-28, 8d
+    1.3.2 Thiet ke CSDL ERD/SQL (ES21, 5d)            :c132, 2026-12-28, 5d
+    1.3.3 Thiet ke luong & Prompt AI (ES23, 5d)       :c133, 2026-12-30, 5d
+
+    section M1.4 - Phat trien va Tich hop AI
+    1.4.1 Xay dung Backend API & DL (ES29, 7d)        :crit, c141, 2027-01-05, 7d
+    1.4.2 Xay dung mo-dun AI lap lich (ES31, 7d)      :c142, 2027-01-07, 7d
+    1.4.3 Xay dung Frontend & Tich hop (ES32, 12d)    :crit, c143, 2027-01-08, 12d
+
+    section M1.5 - Kiem thu va UAT
+    1.5.1 Lap Test Plan & Test Case (ES21, 5d)        :c151, 2026-12-28, 5d
+    1.5.2 Kiem thu API & Chat luong AI (ES44, 5d)     :crit, c152, 2027-01-20, 5d
+    1.5.3 Danh gia UAT & Sua loi (ES49, 5d)           :crit, c153, 2027-01-25, 5d
+
+    section M1.6 - Demo va Bao cao NCKH
+    1.6.1 Dong goi moi truong & Demo (ES54, 5d)       :crit, c161, 2027-01-30, 5d
+    1.6.2 Viet bao cao NCKH & HDSD (ES45, 9d)         :c162, 2027-01-21, 9d
+    1.6.3 Chuan bi Slide & Nghiem thu (ES59, 5d)      :crit, c163, 2027-02-04, 5d
+```
+
+### 3.2. Biểu đồ Mermaid Gantt quy đổi theo lịch dương lịch thực tế (đồng bộ GitHub Roadmap `112` ngày)
 
 > **Quy ước:** Các gói có nhãn `:crit` khớp 100% với **11 gói thuộc Đường găng (`CP1`, `TF = 0`)** trong [02_mang_cong_viec_va_duong_gang_cpm.md](./02_mang_cong_viec_va_duong_gang_cpm.md): `1.1.1, 1.2.1, 1.2.2, 1.2.3, 1.3.1, 1.4.1, 1.4.3, 1.5.2, 1.5.3, 1.6.1, 1.6.3`. Khung ngày dương lịch (`Start Date` → `Target Date`) đã tính cả thời gian giãn lịch cho `4` tuần thi/nghỉ Tết để khớp 100% với **GitHub Projects Roadmap**.
 
@@ -95,30 +138,30 @@ gantt
 
 ---
 
-### 3.2. Bảng Schedule Baseline chốt cuối cùng (100% WBS Cấp 3)
+### 3.3. Bảng Schedule Baseline chốt cuối cùng (100% WBS Cấp 3)
 
-> **Ghi chú:** Cột `D hiệu dụng` lấy trực tiếp từ bảng quy đổi `01_` và `02_` (tổng trên Đường găng = `64` ngày). Cột `Start Date` – `Target Date` là khung ngày dương lịch trên GitHub Projects (đã giãn qua `4` tuần thi/Tết, tổng `112` ngày).
+> **Ghi chú:** Cột `ES / EF` và `D hiệu dụng` khớp 100% bảng CPM (`02_`, tổng trên Đường găng = `64` ngày). Cột `Start Date` – `Target Date` là khung ngày dương lịch đồng bộ trên GitHub Projects (đã giãn qua `4` tuần thi/Tết, tổng `112` ngày).
 
-| Mã WBS | Issue # | Milestone | Phụ trách (`R`) | Start Date | Target Date | `D` hiệu dụng (`01_`/`02_`) | Khung lịch GitHub | Đường găng (`TF=0`)? |
-| :---: | :-: | :---: | :--- | :---: | :---: | :-: | :-: | :---: |
-| **1.1.1** | `#1` | `M1.1` | Phạm Trường An (`BA`) | `2026-12-07` | `2026-12-20` | `4` ngày | `14` ngày | **Có** |
-| **1.1.2** | `#2` | `M1.1` | Nguyễn Văn Đa (`CR`) | `2026-12-07` | `2026-12-20` | `6` ngày | `14` ngày | Không |
-| **1.1.3** | `#3` | `M1.1` | Vũ Hương Lan (`PM`) & Nguyễn Văn Đa (`CR`) | `2026-12-07` | `2027-03-28` | `8` ngày | `112` ngày | Không |
-| **1.2.1** | `#4` | `M1.2` | Phạm Trường An (`BA`) | `2026-12-14` | `2026-12-27` | `5` ngày | `14` ngày | **Có** |
-| **1.2.2** | `#5` | `M1.2` | Phạm Trường An (`BA`) | `2026-12-28` | `2027-01-10` | `4` ngày | `14` ngày | **Có** |
-| **1.2.3** | `#6` | `M1.2` | Phạm Trường An (`BA`) | `2027-01-04` | `2027-01-24` | `8` ngày | `21` ngày | **Có** |
-| **1.3.1** | `#7` | `M1.3` | Cao Thanh Tùng (`FE`) | `2027-01-11` | `2027-02-07` | `8` ngày | `28` ngày | **Có** |
-| **1.3.2** | `#8` | `M1.3` | Nguyễn Hữu Quyết (`BE`) | `2027-01-11` | `2027-01-31` | `5` ngày | `21` ngày | Không |
-| **1.3.3** | `#9` | `M1.3` | Nguyễn Hữu Quyết (`BE`) | `2027-01-18` | `2027-02-07` | `5` ngày | `21` ngày | Không |
-| **1.4.1** | `#10` | `M1.4` | Nguyễn Hữu Quyết (`BE`) | `2027-02-01` | `2027-02-28` | `7` ngày | `28` ngày | **Có** |
-| **1.4.2** | `#11` | `M1.4` | Nguyễn Hữu Quyết (`BE`) | `2027-02-08` | `2027-03-14` | `7` ngày | `35` ngày | Không |
-| **1.4.3** | `#12` | `M1.4` | Cao Thanh Tùng (`FE`) | `2027-02-08` | `2027-03-14` | `12` ngày | `35` ngày | **Có** |
-| **1.5.1** | `#13` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `2027-01-25` | `2027-02-14` | `5` ngày | `21` ngày | Không |
-| **1.5.2** | `#14` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `2027-02-22` | `2027-03-14` | `5` ngày | `21` ngày | **Có** |
-| **1.5.3** | `#15` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `2027-03-15` | `2027-03-28` | `5` ngày | `14` ngày | **Có** |
-| **1.6.1** | `#16` | `M1.6` | Nguyễn Hữu Quyết (`BE`) & Cao Thanh Tùng (`FE`) | `2027-03-15` | `2027-03-28` | `5` ngày | `14` ngày | **Có** |
-| **1.6.2** | `#17` | `M1.6` | Nguyễn Văn Đa (`CR`) | `2027-01-25` | `2027-03-28` | `9` ngày | `63` ngày | Không |
-| **1.6.3** | `#18` | `M1.6` | Phạm Trường An (`BA`) & Nguyễn Văn Đa (`CR`) | `2027-03-15` | `2027-03-28` | `5` ngày | `14` ngày | **Có** |
+| Mã WBS | Issue # | Milestone | Phụ trách (`R`) | `ES → EF` (CPM) | `D` hiệu dụng (`01_`/`02_`) | Start Date (GitHub) | Target Date (GitHub) | Khung lịch GitHub | Đường găng (`TF=0`)? |
+| :---: | :-: | :---: | :--- | :---: | :-: | :---: | :---: | :-: | :---: |
+| **1.1.1** | `#1` | `M1.1` | Phạm Trường An (`BA`) | `0 → 4` | `4` ngày | `2026-12-07` | `2026-12-20` | `14` ngày | **Có** |
+| **1.1.2** | `#2` | `M1.1` | Nguyễn Văn Đa (`CR`) | `4 → 10` | `6` ngày | `2026-12-07` | `2026-12-20` | `14` ngày | Không |
+| **1.1.3** | `#3` | `M1.1` | Vũ Hương Lan (`PM`) & Nguyễn Văn Đa (`CR`) | `6 → 14` | `8` ngày | `2026-12-07` | `2027-03-28` | `112` ngày | Không |
+| **1.2.1** | `#4` | `M1.2` | Phạm Trường An (`BA`) | `4 → 9` | `5` ngày | `2026-12-14` | `2026-12-27` | `14` ngày | **Có** |
+| **1.2.2** | `#5` | `M1.2` | Phạm Trường An (`BA`) | `9 → 13` | `4` ngày | `2026-12-28` | `2027-01-10` | `14` ngày | **Có** |
+| **1.2.3** | `#6` | `M1.2` | Phạm Trường An (`BA`) | `13 → 21` | `8` ngày | `2027-01-04` | `2027-01-24` | `21` ngày | **Có** |
+| **1.3.1** | `#7` | `M1.3` | Cao Thanh Tùng (`FE`) | `21 → 29` | `8` ngày | `2027-01-11` | `2027-02-07` | `28` ngày | **Có** |
+| **1.3.2** | `#8` | `M1.3` | Nguyễn Hữu Quyết (`BE`) | `21 → 26` | `5` ngày | `2027-01-11` | `2027-01-31` | `21` ngày | Không |
+| **1.3.3** | `#9` | `M1.3` | Nguyễn Hữu Quyết (`BE`) | `23 → 28` | `5` ngày | `2027-01-18` | `2027-02-07` | `21` ngày | Không |
+| **1.4.1** | `#10` | `M1.4` | Nguyễn Hữu Quyết (`BE`) | `29 → 36` | `7` ngày | `2027-02-01` | `2027-02-28` | `28` ngày | **Có** |
+| **1.4.2** | `#11` | `M1.4` | Nguyễn Hữu Quyết (`BE`) | `31 → 38` | `7` ngày | `2027-02-08` | `2027-03-14` | `35` ngày | Không |
+| **1.4.3** | `#12` | `M1.4` | Cao Thanh Tùng (`FE`) | `32 → 44` | `12` ngày | `2027-02-08` | `2027-03-14` | `35` ngày | **Có** |
+| **1.5.1** | `#13` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `21 → 26` | `5` ngày | `2027-01-25` | `2027-02-14` | `21` ngày | Không |
+| **1.5.2** | `#14` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `44 → 49` | `5` ngày | `2027-02-22` | `2027-03-14` | `21` ngày | **Có** |
+| **1.5.3** | `#15` | `M1.5` | Trịnh Thị Thanh Thư (`QA`) | `49 → 54` | `5` ngày | `2027-03-15` | `2027-03-28` | `14` ngày | **Có** |
+| **1.6.1** | `#16` | `M1.6` | Nguyễn Hữu Quyết (`BE`) & Cao Thanh Tùng (`FE`) | `54 → 59` | `5` ngày | `2027-03-15` | `2027-03-28` | `14` ngày | **Có** |
+| **1.6.2** | `#17` | `M1.6` | Nguyễn Văn Đa (`CR`) | `45 → 54` | `9` ngày | `2027-01-25` | `2027-03-28` | `63` ngày | Không |
+| **1.6.3** | `#18` | `M1.6` | Phạm Trường An (`BA`) & Nguyễn Văn Đa (`CR`) | `59 → 64` | `5` ngày | `2027-03-15` | `2027-03-28` | `14` ngày | **Có** |
 
 > **Tổng hợp các mốc Milestone (Due Date trên GitHub Projects):**
 > - `M1.1`: `2026-12-20` *(hoàn tất khởi tạo; `1.1.3` giám sát xuyên suốt đến `2027-03-28`)*
@@ -134,7 +177,7 @@ gantt
 
 ### 4.1. Checklist đồng bộ trên GitHub Projects
 
-- [x] `Start Date` và `Target Date` của `18/18` Issues (`#1`–`#18`) khớp 100% với Bảng Schedule Baseline ở mục `3.2`.
+- [x] `Start Date` và `Target Date` của `18/18` Issues (`#1`–`#18`) khớp 100% với Bảng Schedule Baseline ở mục `3.3`.
 - [x] `Due Date` của `6/6` Milestones (`M1.1`–`M1.6`) khớp với ngày kết thúc (`EF`) của gói cuối cùng thuộc từng Milestone.
 - [x] Tạo nhãn (Label) `critical-path` với mã màu đỏ `#B60205` và gắn cho đủ **11 Issues thuộc Đường găng** (`#1, #4, #5, #6, #7, #10, #12, #14, #15, #16, #18`).
 - [x] Chụp phần hiển thị chế độ **Roadmap View** trên GitHub Projects (`https://github.com/users/LanLann2503/projects/11`), lưu vào `images/roadmap_baseline.png`. Ảnh minh họa 16 dòng đầu; ngày của `18/18` Issues và 11 nhãn đã được đối chiếu riêng.
