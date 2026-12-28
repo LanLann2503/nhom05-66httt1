@@ -123,4 +123,4 @@ Phân tích và phân nhóm theo ma trận **Quyền lực (Power) / Mức độ
   - **Trịnh Thị Thanh Thư (QA):** Hoàn thiện log review QC-06 và biên bản họp số 02 vào Tệp 03, commit lên nhánh nhóm.
   - **Phạm Trường An (BA):** Hoàn thiện Tệp 04 (HSMT rút gọn & chấm thầu 3 nhà thầu).
   - **Vũ Hương Lan (PM) & Nguyễn Văn Đa:** Tổng hợp Tệp 05 (Plan vs Actual, Checklist F01–F12), kiểm tra toàn bộ Git log.
-  - **Cao Thanh Tùng & Nguyễn Hữu Quyết:** Hỗ trợ hoàn thiện slide bảo vệ `slide_bao_ve_cuoi_ky.pdf` và chụp ảnh minh chứng mới nhất trên GitHub Projects.
+  - **Cao Thanh Tùng & Nguyễn Hữu Quyết:** Hỗ trợ hoàn thiện slide bảo vệ `slide_bao_ve_cuoi_ky.pdf` và chụp ảnh minh chứng mới nhất trên GitHub Projects .
