@@ -227,4 +227,4 @@ $$G_{\min (\text{đạt KT})} = \min(G_A,\; G_B) = \min(21.200.000,\; 20.500.000
 - [x] Có đủ **3 đợt thanh toán** (`30%–40%–30%`), **bảo đảm dự thầu** (`2%` trong khung `1–3%`), **bảo đảm thực hiện HĐ** (`5%` trong khung `2–10%`), **bảo hành `12` tháng**, **phạt chậm tiến độ** & **thang `100` điểm kỹ thuật** (ngưỡng đạt `≥ 75/100`).
 - [x] Thực hành chấm **3 nhà thầu (`NT-A`, `NT-B`, `NT-C`)** theo công thức **KT `30%` + Giá `70%`**.
 - [x] Có **01 nhà thầu giá rẻ bị loại kỹ thuật (`NT-C`, `62/100 < 75`)** và **không đưa vào $G_{\min}$**.
-- [x] So sánh rõ **02 nhà thầu đạt KT (`NT-A` vs `NT-B`)**, kết luận **`NT-A` trúng thầu** kèm phân tích thuyết phục.
+- [x] So sánh rõ **02 nhà thầu đạt KT (`NT-A` vs `NT-B`)**, kết luận **`NT-A` trúng thầu** kèm phân tích thuyết phục. 
